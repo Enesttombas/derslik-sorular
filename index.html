@@ -13652,7 +13652,7 @@ html,body{margin:0;background:#101218;color:#f5f3ed}
 .derslik-app{min-height:100dvh}
 #root{max-width:48rem;margin:auto;padding:24px 16px}
 #root:has(.os-test){padding:0 16px}
-</style></head><body><div class="derslik-app"><main><div id="root"></div></main></div><script>"use client";(()=>{var iI=Object.create;var _d=Object.defineProperty;var uI=Object.getOwnPropertyDescriptor;var rI=Object.getOwnPropertyNames;var nI=Object.getPrototypeOf,dI=Object.prototype.hasOwnProperty;var le=(a,e)=>()=>(e||a((e={exports:{}}).exports,e),e.exports);var oI=(a,e,l,t)=>{if(e&&typeof e=="object"||typeof e=="function")for(let i of rI(e))!dI.call(a,i)&&i!==l&&_d(a,i,{get:()=>e[i],enumerable:!(t=uI(e,i))||t.enumerable});return a};var ul=(a,e,l)=>(l=a!=null?iI(nI(a)):{},oI(e||!a||!a.__esModule?_d(l,"default",{value:a,enumerable:!0}):l,a));var so=le(Z=>{"use strict";var or=Symbol.for("react.transitional.element"),sI=Symbol.for("react.portal"),fI=Symbol.for("react.fragment"),cI=Symbol.for("react.strict_mode"),mI=Symbol.for("react.profiler"),II=Symbol.for("react.consumer"),kI=Symbol.for("react.context"),yI=Symbol.for("react.forward_ref"),pI=Symbol.for("react.suspense"),gI=Symbol.for("react.memo"),to=Symbol.for("react.lazy"),bI=Symbol.for("react.activity"),$d=Symbol.iterator;function hI(a){return a===null||typeof a!="object"?null:(a=$d&&a[$d]||a["@@iterator"],typeof a=="function"?a:null)}var io={isMounted:function(){return!1},enqueueForceUpdate:function(){},enqueueReplaceState:function(){},enqueueSetState:function(){}},uo=Object.assign,ro={};function Zl(a,e,l){this.props=a,this.context=e,this.refs=ro,this.updater=l||io}Zl.prototype.isReactComponent={};Zl.prototype.setState=function(a,e){if(typeof a!="object"&&typeof a!="function"&&a!=null)throw Error("takes an object of state variables to update or a function which returns an object of state variables.");this.updater.enqueueSetState(this,a,e,"setState")};Zl.prototype.forceUpdate=function(a){this.updater.enqueueForceUpdate(this,a,"forceUpdate")};function no(){}no.prototype=Zl.prototype;function sr(a,e,l){this.props=a,this.context=e,this.refs=ro,this.updater=l||io}var fr=sr.prototype=new no;fr.constructor=sr;uo(fr,Zl.prototype);fr.isPureReactComponent=!0;var ao=Array.isArray;function dr(){}var E={H:null,A:null,T:null,S:null},oo=Object.prototype.hasOwnProperty;function cr(a,e,l){var t=l.ref;return{$$typeof:or,type:a,key:e,ref:t!==void 0?t:null,props:l}}function LI(a,e){return cr(a.type,e,a.props)}function mr(a){return typeof a=="object"&&a!==null&&a.$$typeof===or}function SI(a){var e={"=":"=0",":":"=2"};return"$"+a.replace(/[=:]/g,function(l){return e[l]})}var eo=/\/+/g;function nr(a,e){return typeof a=="object"&&a!==null&&a.key!=null?SI(""+a.key):e.toString(36)}function xI(a){switch(a.status){case"fulfilled":return a.value;case"rejected":throw a.reason;default:switch(typeof a.status=="string"?a.then(dr,dr):(a.status="pending",a.then(function(e){a.status==="pending"&&(a.status="fulfilled",a.value=e)},function(e){a.status==="pending"&&(a.status="rejected",a.reason=e)})),a.status){case"fulfilled":return a.value;case"rejected":throw a.reason}}throw a}function zl(a,e,l,t,i){var u=typeof a;(u==="undefined"||u==="boolean")&&(a=null);var r=!1;if(a===null)r=!0;else switch(u){case"bigint":case"string":case"number":r=!0;break;case"object":switch(a.$$typeof){case or:case sI:r=!0;break;case to:return r=a._init,zl(r(a._payload),e,l,t,i)}}if(r)return i=i(a),r=t===""?"."+nr(a,0):t,ao(i)?(l="",r!=null&&(l=r.replace(eo,"$&/")+"/"),zl(i,e,l,"",function(f){return f})):i!=null&&(mr(i)&&(i=LI(i,l+(i.key==null||a&&a.key===i.key?"":(""+i.key).replace(eo,"$&/")+"/")+r)),e.push(i)),1;r=0;var n=t===""?".":t+":";if(ao(a))for(var d=0;d<a.length;d++)t=a[d],u=n+nr(t,d),r+=zl(t,e,l,u,i);else if(d=hI(a),typeof d=="function")for(a=d.call(a),d=0;!(t=a.next()).done;)t=t.value,u=n+nr(t,d++),r+=zl(t,e,l,u,i);else if(u==="object"){if(typeof a.then=="function")return zl(xI(a),e,l,t,i);throw e=String(a),Error("Objects are not valid as a React child (found: "+(e==="[object Object]"?"object with keys {"+Object.keys(a).join(", ")+"}":e)+"). If you meant to render a collection of children, use an array instead.")}return r}function zi(a,e,l){if(a==null)return a;var t=[],i=0;return zl(a,t,"","",function(u){return e.call(l,u,i++)}),t}function CI(a){if(a._status===-1){var e=a._result;e=e(),e.then(function(l){(a._status===0||a._status===-1)&&(a._status=1,a._result=l)},function(l){(a._status===0||a._status===-1)&&(a._status=2,a._result=l)}),a._status===-1&&(a._status=0,a._result=e)}if(a._status===1)return a._result.default;throw a._result}var lo=typeof reportError=="function"?reportError:function(a){if(typeof window=="object"&&typeof window.ErrorEvent=="function"){var e=new window.ErrorEvent("error",{bubbles:!0,cancelable:!0,message:typeof a=="object"&&a!==null&&typeof a.message=="string"?String(a.message):String(a),error:a});if(!window.dispatchEvent(e))return}else if(typeof process=="object"&&typeof process.emit=="function"){process.emit("uncaughtException",a);return}console.error(a)},MI={map:zi,forEach:function(a,e,l){zi(a,function(){e.apply(this,arguments)},l)},count:function(a){var e=0;return zi(a,function(){e++}),e},toArray:function(a){return zi(a,function(e){return e})||[]},only:function(a){if(!mr(a))throw Error("React.Children.only expected to receive a single React element child.");return a}};Z.Activity=bI;Z.Children=MI;Z.Component=Zl;Z.Fragment=fI;Z.Profiler=mI;Z.PureComponent=sr;Z.StrictMode=cI;Z.Suspense=pI;Z.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=E;Z.__COMPILER_RUNTIME={__proto__:null,c:function(a){return E.H.useMemoCache(a)}};Z.cache=function(a){return function(){return a.apply(null,arguments)}};Z.cacheSignal=function(){return null};Z.cloneElement=function(a,e,l){if(a==null)throw Error("The argument must be a React element, but you passed "+a+".");var t=uo({},a.props),i=a.key;if(e!=null)for(u in e.key!==void 0&&(i=""+e.key),e)!oo.call(e,u)||u==="key"||u==="__self"||u==="__source"||u==="ref"&&e.ref===void 0||(t[u]=e[u]);var u=arguments.length-2;if(u===1)t.children=l;else if(1<u){for(var r=Array(u),n=0;n<u;n++)r[n]=arguments[n+2];t.children=r}return cr(a.type,i,t)};Z.createContext=function(a){return a={$$typeof:kI,_currentValue:a,_currentValue2:a,_threadCount:0,Provider:null,Consumer:null},a.Provider=a,a.Consumer={$$typeof:II,_context:a},a};Z.createElement=function(a,e,l){var t,i={},u=null;if(e!=null)for(t in e.key!==void 0&&(u=""+e.key),e)oo.call(e,t)&&t!=="key"&&t!=="__self"&&t!=="__source"&&(i[t]=e[t]);var r=arguments.length-2;if(r===1)i.children=l;else if(1<r){for(var n=Array(r),d=0;d<r;d++)n[d]=arguments[d+2];i.children=n}if(a&&a.defaultProps)for(t in r=a.defaultProps,r)i[t]===void 0&&(i[t]=r[t]);return cr(a,u,i)};Z.createRef=function(){return{current:null}};Z.forwardRef=function(a){return{$$typeof:yI,render:a}};Z.isValidElement=mr;Z.lazy=function(a){return{$$typeof:to,_payload:{_status:-1,_result:a},_init:CI}};Z.memo=function(a,e){return{$$typeof:gI,type:a,compare:e===void 0?null:e}};Z.startTransition=function(a){var e=E.T,l={};E.T=l;try{var t=a(),i=E.S;i!==null&&i(l,t),typeof t=="object"&&t!==null&&typeof t.then=="function"&&t.then(dr,lo)}catch(u){lo(u)}finally{e!==null&&l.types!==null&&(e.types=l.types),E.T=e}};Z.unstable_useCacheRefresh=function(){return E.H.useCacheRefresh()};Z.use=function(a){return E.H.use(a)};Z.useActionState=function(a,e,l){return E.H.useActionState(a,e,l)};Z.useCallback=function(a,e){return E.H.useCallback(a,e)};Z.useContext=function(a){return E.H.useContext(a)};Z.useDebugValue=function(){};Z.useDeferredValue=function(a,e){return E.H.useDeferredValue(a,e)};Z.useEffect=function(a,e){return E.H.useEffect(a,e)};Z.useEffectEvent=function(a){return E.H.useEffectEvent(a)};Z.useId=function(){return E.H.useId()};Z.useImperativeHandle=function(a,e,l){return E.H.useImperativeHandle(a,e,l)};Z.useInsertionEffect=function(a,e){return E.H.useInsertionEffect(a,e)};Z.useLayoutEffect=function(a,e){return E.H.useLayoutEffect(a,e)};Z.useMemo=function(a,e){return E.H.useMemo(a,e)};Z.useOptimistic=function(a,e){return E.H.useOptimistic(a,e)};Z.useReducer=function(a,e,l){return E.H.useReducer(a,e,l)};Z.useRef=function(a){return E.H.useRef(a)};Z.useState=function(a){return E.H.useState(a)};Z.useSyncExternalStore=function(a,e,l){return E.H.useSyncExternalStore(a,e,l)};Z.useTransition=function(){return E.H.useTransition()};Z.version="19.2.6"});var rl=le((Sp,fo)=>{"use strict";fo.exports=so()});var vo=le(V=>{"use strict";function hr(a,e){var l=a.length;a.push(e);a:for(;0<l;){var t=l-1>>>1,i=a[t];if(0<Ai(i,e))a[t]=e,a[l]=i,l=t;else break a}}function te(a){return a.length===0?null:a[0]}function ji(a){if(a.length===0)return null;var e=a[0],l=a.pop();if(l!==e){a[0]=l;a:for(var t=0,i=a.length,u=i>>>1;t<u;){var r=2*(t+1)-1,n=a[r],d=r+1,f=a[d];if(0>Ai(n,l))d<i&&0>Ai(f,n)?(a[t]=f,a[d]=l,t=d):(a[t]=n,a[r]=l,t=r);else if(d<i&&0>Ai(f,l))a[t]=f,a[d]=l,t=d;else break a}}return e}function Ai(a,e){var l=a.sortIndex-e.sortIndex;return l!==0?l:a.id-e.id}V.unstable_now=void 0;typeof performance=="object"&&typeof performance.now=="function"?(po=performance,V.unstable_now=function(){return po.now()}):(pr=Date,go=pr.now(),V.unstable_now=function(){return pr.now()-go});var po,pr,go,se=[],Ae=[],GI=1,Ra=null,pa=3,Lr=!1,vt=!1,zt=!1,Sr=!1,Lo=typeof setTimeout=="function"?setTimeout:null,So=typeof clearTimeout=="function"?clearTimeout:null,bo=typeof setImmediate<"u"?setImmediate:null;function Ti(a){for(var e=te(Ae);e!==null;){if(e.callback===null)ji(Ae);else if(e.startTime<=a)ji(Ae),e.sortIndex=e.expirationTime,hr(se,e);else break;e=te(Ae)}}function xr(a){if(zt=!1,Ti(a),!vt)if(te(se)!==null)vt=!0,Tl||(Tl=!0,Al());else{var e=te(Ae);e!==null&&Cr(xr,e.startTime-a)}}var Tl=!1,Zt=-1,xo=5,Co=-1;function Mo(){return Sr?!0:!(V.unstable_now()-Co<xo)}function gr(){if(Sr=!1,Tl){var a=V.unstable_now();Co=a;var e=!0;try{a:{vt=!1,zt&&(zt=!1,So(Zt),Zt=-1),Lr=!0;var l=pa;try{e:{for(Ti(a),Ra=te(se);Ra!==null&&!(Ra.expirationTime>a&&Mo());){var t=Ra.callback;if(typeof t=="function"){Ra.callback=null,pa=Ra.priorityLevel;var i=t(Ra.expirationTime<=a);if(a=V.unstable_now(),typeof i=="function"){Ra.callback=i,Ti(a),e=!0;break e}Ra===te(se)&&ji(se),Ti(a)}else ji(se);Ra=te(se)}if(Ra!==null)e=!0;else{var u=te(Ae);u!==null&&Cr(xr,u.startTime-a),e=!1}}break a}finally{Ra=null,pa=l,Lr=!1}e=void 0}}finally{e?Al():Tl=!1}}}var Al;typeof bo=="function"?Al=function(){bo(gr)}:typeof MessageChannel<"u"?(br=new MessageChannel,ho=br.port2,br.port1.onmessage=gr,Al=function(){ho.postMessage(null)}):Al=function(){Lo(gr,0)};var br,ho;function Cr(a,e){Zt=Lo(function(){a(V.unstable_now())},e)}V.unstable_IdlePriority=5;V.unstable_ImmediatePriority=1;V.unstable_LowPriority=4;V.unstable_NormalPriority=3;V.unstable_Profiling=null;V.unstable_UserBlockingPriority=2;V.unstable_cancelCallback=function(a){a.callback=null};V.unstable_forceFrameRate=function(a){0>a||125<a?console.error("forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"):xo=0<a?Math.floor(1e3/a):5};V.unstable_getCurrentPriorityLevel=function(){return pa};V.unstable_next=function(a){switch(pa){case 1:case 2:case 3:var e=3;break;default:e=pa}var l=pa;pa=e;try{return a()}finally{pa=l}};V.unstable_requestPaint=function(){Sr=!0};V.unstable_runWithPriority=function(a,e){switch(a){case 1:case 2:case 3:case 4:case 5:break;default:a=3}var l=pa;pa=a;try{return e()}finally{pa=l}};V.unstable_scheduleCallback=function(a,e,l){var t=V.unstable_now();switch(typeof l=="object"&&l!==null?(l=l.delay,l=typeof l=="number"&&0<l?t+l:t):l=t,a){case 1:var i=-1;break;case 2:i=250;break;case 5:i=1073741823;break;case 4:i=1e4;break;default:i=5e3}return i=l+i,a={id:GI++,callback:e,priorityLevel:a,startTime:l,expirationTime:i,sortIndex:-1},l>t?(a.sortIndex=l,hr(Ae,a),te(se)===null&&a===te(Ae)&&(zt?(So(Zt),Zt=-1):zt=!0,Cr(xr,l-t))):(a.sortIndex=i,hr(se,a),vt||Lr||(vt=!0,Tl||(Tl=!0,Al()))),a};V.unstable_shouldYield=Mo;V.unstable_wrapCallback=function(a){var e=pa;return function(){var l=pa;pa=e;try{return a.apply(this,arguments)}finally{pa=l}}}});var Zo=le((og,zo)=>{"use strict";zo.exports=vo()});var Do=le(ba=>{"use strict";var PI=rl();function Bo(a){var e="https://react.dev/errors/"+a;if(1<arguments.length){e+="?args[]="+encodeURIComponent(arguments[1]);for(var l=2;l<arguments.length;l++)e+="&args[]="+encodeURIComponent(arguments[l])}return"Minified React error #"+a+"; visit "+e+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function Te(){}var ga={d:{f:Te,r:function(){throw Error(Bo(522))},D:Te,C:Te,L:Te,m:Te,X:Te,S:Te,M:Te},p:0,findDOMNode:null},wI=Symbol.for("react.portal");function NI(a,e,l){var t=3<arguments.length&&arguments[3]!==void 0?arguments[3]:null;return{$$typeof:wI,key:t==null?null:""+t,children:a,containerInfo:e,implementation:l}}var Bt=PI.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;function Hi(a,e){if(a==="font")return"";if(typeof e=="string")return e==="use-credentials"?e:""}ba.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=ga;ba.createPortal=function(a,e){var l=2<arguments.length&&arguments[2]!==void 0?arguments[2]:null;if(!e||e.nodeType!==1&&e.nodeType!==9&&e.nodeType!==11)throw Error(Bo(299));return NI(a,e,null,l)};ba.flushSync=function(a){var e=Bt.T,l=ga.p;try{if(Bt.T=null,ga.p=2,a)return a()}finally{Bt.T=e,ga.p=l,ga.d.f()}};ba.preconnect=function(a,e){typeof a=="string"&&(e?(e=e.crossOrigin,e=typeof e=="string"?e==="use-credentials"?e:"":void 0):e=null,ga.d.C(a,e))};ba.prefetchDNS=function(a){typeof a=="string"&&ga.d.D(a)};ba.preinit=function(a,e){if(typeof a=="string"&&e&&typeof e.as=="string"){var l=e.as,t=Hi(l,e.crossOrigin),i=typeof e.integrity=="string"?e.integrity:void 0,u=typeof e.fetchPriority=="string"?e.fetchPriority:void 0;l==="style"?ga.d.S(a,typeof e.precedence=="string"?e.precedence:void 0,{crossOrigin:t,integrity:i,fetchPriority:u}):l==="script"&&ga.d.X(a,{crossOrigin:t,integrity:i,fetchPriority:u,nonce:typeof e.nonce=="string"?e.nonce:void 0})}};ba.preinitModule=function(a,e){if(typeof a=="string")if(typeof e=="object"&&e!==null){if(e.as==null||e.as==="script"){var l=Hi(e.as,e.crossOrigin);ga.d.M(a,{crossOrigin:l,integrity:typeof e.integrity=="string"?e.integrity:void 0,nonce:typeof e.nonce=="string"?e.nonce:void 0})}}else e==null&&ga.d.M(a)};ba.preload=function(a,e){if(typeof a=="string"&&typeof e=="object"&&e!==null&&typeof e.as=="string"){var l=e.as,t=Hi(l,e.crossOrigin);ga.d.L(a,l,{crossOrigin:t,integrity:typeof e.integrity=="string"?e.integrity:void 0,nonce:typeof e.nonce=="string"?e.nonce:void 0,type:typeof e.type=="string"?e.type:void 0,fetchPriority:typeof e.fetchPriority=="string"?e.fetchPriority:void 0,referrerPolicy:typeof e.referrerPolicy=="string"?e.referrerPolicy:void 0,imageSrcSet:typeof e.imageSrcSet=="string"?e.imageSrcSet:void 0,imageSizes:typeof e.imageSizes=="string"?e.imageSizes:void 0,media:typeof e.media=="string"?e.media:void 0})}};ba.preloadModule=function(a,e){if(typeof a=="string")if(e){var l=Hi(e.as,e.crossOrigin);ga.d.m(a,{as:typeof e.as=="string"&&e.as!=="script"?e.as:void 0,crossOrigin:l,integrity:typeof e.integrity=="string"?e.integrity:void 0})}else ga.d.m(a)};ba.requestFormReset=function(a){ga.d.r(a)};ba.unstable_batchedUpdates=function(a,e){return a(e)};ba.useFormState=function(a,e,l){return Bt.H.useFormState(a,e,l)};ba.useFormStatus=function(){return Bt.H.useHostTransitionStatus()};ba.version="19.2.6"});var jo=le((fg,To)=>{"use strict";function Ao(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(Ao)}catch(a){console.error(a)}}Ao(),To.exports=Do()});var Fm=le(ur=>{"use strict";var da=Zo(),rf=rl(),WI=jo();function g(a){var e="https://react.dev/errors/"+a;if(1<arguments.length){e+="?args[]="+encodeURIComponent(arguments[1]);for(var l=2;l<arguments.length;l++)e+="&args[]="+encodeURIComponent(arguments[l])}return"Minified React error #"+a+"; visit "+e+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function nf(a){return!(!a||a.nodeType!==1&&a.nodeType!==9&&a.nodeType!==11)}function ki(a){var e=a,l=a;if(a.alternate)for(;e.return;)e=e.return;else{a=e;do e=a,(e.flags&4098)!==0&&(l=e.return),a=e.return;while(a)}return e.tag===3?l:null}function df(a){if(a.tag===13){var e=a.memoizedState;if(e===null&&(a=a.alternate,a!==null&&(e=a.memoizedState)),e!==null)return e.dehydrated}return null}function of(a){if(a.tag===31){var e=a.memoizedState;if(e===null&&(a=a.alternate,a!==null&&(e=a.memoizedState)),e!==null)return e.dehydrated}return null}function Ho(a){if(ki(a)!==a)throw Error(g(188))}function RI(a){var e=a.alternate;if(!e){if(e=ki(a),e===null)throw Error(g(188));return e!==a?null:a}for(var l=a,t=e;;){var i=l.return;if(i===null)break;var u=i.alternate;if(u===null){if(t=i.return,t!==null){l=t;continue}break}if(i.child===u.child){for(u=i.child;u;){if(u===l)return Ho(i),a;if(u===t)return Ho(i),e;u=u.sibling}throw Error(g(188))}if(l.return!==t.return)l=i,t=u;else{for(var r=!1,n=i.child;n;){if(n===l){r=!0,l=i,t=u;break}if(n===t){r=!0,t=i,l=u;break}n=n.sibling}if(!r){for(n=u.child;n;){if(n===l){r=!0,l=u,t=i;break}if(n===t){r=!0,t=u,l=i;break}n=n.sibling}if(!r)throw Error(g(189))}}if(l.alternate!==t)throw Error(g(190))}if(l.tag!==3)throw Error(g(188));return l.stateNode.current===l?a:e}function sf(a){var e=a.tag;if(e===5||e===26||e===27||e===6)return a;for(a=a.child;a!==null;){if(e=sf(a),e!==null)return e;a=a.sibling}return null}var q=Object.assign,YI=Symbol.for("react.element"),Gi=Symbol.for("react.transitional.element"),wt=Symbol.for("react.portal"),Nl=Symbol.for("react.fragment"),ff=Symbol.for("react.strict_mode"),un=Symbol.for("react.profiler"),cf=Symbol.for("react.consumer"),ge=Symbol.for("react.context"),ad=Symbol.for("react.forward_ref"),rn=Symbol.for("react.suspense"),nn=Symbol.for("react.suspense_list"),ed=Symbol.for("react.memo"),je=Symbol.for("react.lazy"),dn=Symbol.for("react.activity"),UI=Symbol.for("react.memo_cache_sentinel"),Go=Symbol.iterator;function Dt(a){return a===null||typeof a!="object"?null:(a=Go&&a[Go]||a["@@iterator"],typeof a=="function"?a:null)}var XI=Symbol.for("react.client.reference");function on(a){if(a==null)return null;if(typeof a=="function")return a.$$typeof===XI?null:a.displayName||a.name||null;if(typeof a=="string")return a;switch(a){case Nl:return"Fragment";case un:return"Profiler";case ff:return"StrictMode";case rn:return"Suspense";case nn:return"SuspenseList";case dn:return"Activity"}if(typeof a=="object")switch(a.$$typeof){case wt:return"Portal";case ge:return a.displayName||"Context";case cf:return(a._context.displayName||"Context")+".Consumer";case ad:var e=a.render;return a=a.displayName,a||(a=e.displayName||e.name||"",a=a!==""?"ForwardRef("+a+")":"ForwardRef"),a;case ed:return e=a.displayName||null,e!==null?e:on(a.type)||"Memo";case je:e=a._payload,a=a._init;try{return on(a(e))}catch{}}return null}var Nt=Array.isArray,C=rf.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,w=WI.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,cl={pending:!1,data:null,method:null,action:null},sn=[],Wl=-1;function de(a){return{current:a}}function fa(a){0>Wl||(a.current=sn[Wl],sn[Wl]=null,Wl--)}function X(a,e){Wl++,sn[Wl]=a.current,a.current=e}var ne=de(null),ei=de(null),Oe=de(null),Iu=de(null);function ku(a,e){switch(X(Oe,e),X(ei,a),X(ne,null),e.nodeType){case 9:case 11:a=(a=e.documentElement)&&(a=a.namespaceURI)?Us(a):0;break;default:if(a=e.tagName,e=e.namespaceURI)e=Us(e),a=Tm(e,a);else switch(a){case"svg":a=1;break;case"math":a=2;break;default:a=0}}fa(ne),X(ne,a)}function tt(){fa(ne),fa(ei),fa(Oe)}function fn(a){a.memoizedState!==null&&X(Iu,a);var e=ne.current,l=Tm(e,a.type);e!==l&&(X(ei,a),X(ne,l))}function yu(a){ei.current===a&&(fa(ne),fa(ei)),Iu.current===a&&(fa(Iu),ci._currentValue=cl)}var Mr,Po;function dl(a){if(Mr===void 0)try{throw Error()}catch(l){var e=l.stack.trim().match(/\n( *(at )?)/);Mr=e&&e[1]||"",Po=-1<l.stack.indexOf(`
+.os-test .test-sayac{white-space:nowrap;flex-shrink:0}</style></head><body><div class="derslik-app"><main><div id="root"></div></main></div><script>"use client";(()=>{var iI=Object.create;var _d=Object.defineProperty;var uI=Object.getOwnPropertyDescriptor;var rI=Object.getOwnPropertyNames;var nI=Object.getPrototypeOf,dI=Object.prototype.hasOwnProperty;var le=(a,e)=>()=>(e||a((e={exports:{}}).exports,e),e.exports);var oI=(a,e,l,t)=>{if(e&&typeof e=="object"||typeof e=="function")for(let i of rI(e))!dI.call(a,i)&&i!==l&&_d(a,i,{get:()=>e[i],enumerable:!(t=uI(e,i))||t.enumerable});return a};var ul=(a,e,l)=>(l=a!=null?iI(nI(a)):{},oI(e||!a||!a.__esModule?_d(l,"default",{value:a,enumerable:!0}):l,a));var so=le(Z=>{"use strict";var or=Symbol.for("react.transitional.element"),sI=Symbol.for("react.portal"),fI=Symbol.for("react.fragment"),cI=Symbol.for("react.strict_mode"),mI=Symbol.for("react.profiler"),II=Symbol.for("react.consumer"),kI=Symbol.for("react.context"),yI=Symbol.for("react.forward_ref"),pI=Symbol.for("react.suspense"),gI=Symbol.for("react.memo"),to=Symbol.for("react.lazy"),bI=Symbol.for("react.activity"),$d=Symbol.iterator;function hI(a){return a===null||typeof a!="object"?null:(a=$d&&a[$d]||a["@@iterator"],typeof a=="function"?a:null)}var io={isMounted:function(){return!1},enqueueForceUpdate:function(){},enqueueReplaceState:function(){},enqueueSetState:function(){}},uo=Object.assign,ro={};function Zl(a,e,l){this.props=a,this.context=e,this.refs=ro,this.updater=l||io}Zl.prototype.isReactComponent={};Zl.prototype.setState=function(a,e){if(typeof a!="object"&&typeof a!="function"&&a!=null)throw Error("takes an object of state variables to update or a function which returns an object of state variables.");this.updater.enqueueSetState(this,a,e,"setState")};Zl.prototype.forceUpdate=function(a){this.updater.enqueueForceUpdate(this,a,"forceUpdate")};function no(){}no.prototype=Zl.prototype;function sr(a,e,l){this.props=a,this.context=e,this.refs=ro,this.updater=l||io}var fr=sr.prototype=new no;fr.constructor=sr;uo(fr,Zl.prototype);fr.isPureReactComponent=!0;var ao=Array.isArray;function dr(){}var E={H:null,A:null,T:null,S:null},oo=Object.prototype.hasOwnProperty;function cr(a,e,l){var t=l.ref;return{$$typeof:or,type:a,key:e,ref:t!==void 0?t:null,props:l}}function LI(a,e){return cr(a.type,e,a.props)}function mr(a){return typeof a=="object"&&a!==null&&a.$$typeof===or}function SI(a){var e={"=":"=0",":":"=2"};return"$"+a.replace(/[=:]/g,function(l){return e[l]})}var eo=/\/+/g;function nr(a,e){return typeof a=="object"&&a!==null&&a.key!=null?SI(""+a.key):e.toString(36)}function xI(a){switch(a.status){case"fulfilled":return a.value;case"rejected":throw a.reason;default:switch(typeof a.status=="string"?a.then(dr,dr):(a.status="pending",a.then(function(e){a.status==="pending"&&(a.status="fulfilled",a.value=e)},function(e){a.status==="pending"&&(a.status="rejected",a.reason=e)})),a.status){case"fulfilled":return a.value;case"rejected":throw a.reason}}throw a}function zl(a,e,l,t,i){var u=typeof a;(u==="undefined"||u==="boolean")&&(a=null);var r=!1;if(a===null)r=!0;else switch(u){case"bigint":case"string":case"number":r=!0;break;case"object":switch(a.$$typeof){case or:case sI:r=!0;break;case to:return r=a._init,zl(r(a._payload),e,l,t,i)}}if(r)return i=i(a),r=t===""?"."+nr(a,0):t,ao(i)?(l="",r!=null&&(l=r.replace(eo,"$&/")+"/"),zl(i,e,l,"",function(f){return f})):i!=null&&(mr(i)&&(i=LI(i,l+(i.key==null||a&&a.key===i.key?"":(""+i.key).replace(eo,"$&/")+"/")+r)),e.push(i)),1;r=0;var n=t===""?".":t+":";if(ao(a))for(var d=0;d<a.length;d++)t=a[d],u=n+nr(t,d),r+=zl(t,e,l,u,i);else if(d=hI(a),typeof d=="function")for(a=d.call(a),d=0;!(t=a.next()).done;)t=t.value,u=n+nr(t,d++),r+=zl(t,e,l,u,i);else if(u==="object"){if(typeof a.then=="function")return zl(xI(a),e,l,t,i);throw e=String(a),Error("Objects are not valid as a React child (found: "+(e==="[object Object]"?"object with keys {"+Object.keys(a).join(", ")+"}":e)+"). If you meant to render a collection of children, use an array instead.")}return r}function zi(a,e,l){if(a==null)return a;var t=[],i=0;return zl(a,t,"","",function(u){return e.call(l,u,i++)}),t}function CI(a){if(a._status===-1){var e=a._result;e=e(),e.then(function(l){(a._status===0||a._status===-1)&&(a._status=1,a._result=l)},function(l){(a._status===0||a._status===-1)&&(a._status=2,a._result=l)}),a._status===-1&&(a._status=0,a._result=e)}if(a._status===1)return a._result.default;throw a._result}var lo=typeof reportError=="function"?reportError:function(a){if(typeof window=="object"&&typeof window.ErrorEvent=="function"){var e=new window.ErrorEvent("error",{bubbles:!0,cancelable:!0,message:typeof a=="object"&&a!==null&&typeof a.message=="string"?String(a.message):String(a),error:a});if(!window.dispatchEvent(e))return}else if(typeof process=="object"&&typeof process.emit=="function"){process.emit("uncaughtException",a);return}console.error(a)},MI={map:zi,forEach:function(a,e,l){zi(a,function(){e.apply(this,arguments)},l)},count:function(a){var e=0;return zi(a,function(){e++}),e},toArray:function(a){return zi(a,function(e){return e})||[]},only:function(a){if(!mr(a))throw Error("React.Children.only expected to receive a single React element child.");return a}};Z.Activity=bI;Z.Children=MI;Z.Component=Zl;Z.Fragment=fI;Z.Profiler=mI;Z.PureComponent=sr;Z.StrictMode=cI;Z.Suspense=pI;Z.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=E;Z.__COMPILER_RUNTIME={__proto__:null,c:function(a){return E.H.useMemoCache(a)}};Z.cache=function(a){return function(){return a.apply(null,arguments)}};Z.cacheSignal=function(){return null};Z.cloneElement=function(a,e,l){if(a==null)throw Error("The argument must be a React element, but you passed "+a+".");var t=uo({},a.props),i=a.key;if(e!=null)for(u in e.key!==void 0&&(i=""+e.key),e)!oo.call(e,u)||u==="key"||u==="__self"||u==="__source"||u==="ref"&&e.ref===void 0||(t[u]=e[u]);var u=arguments.length-2;if(u===1)t.children=l;else if(1<u){for(var r=Array(u),n=0;n<u;n++)r[n]=arguments[n+2];t.children=r}return cr(a.type,i,t)};Z.createContext=function(a){return a={$$typeof:kI,_currentValue:a,_currentValue2:a,_threadCount:0,Provider:null,Consumer:null},a.Provider=a,a.Consumer={$$typeof:II,_context:a},a};Z.createElement=function(a,e,l){var t,i={},u=null;if(e!=null)for(t in e.key!==void 0&&(u=""+e.key),e)oo.call(e,t)&&t!=="key"&&t!=="__self"&&t!=="__source"&&(i[t]=e[t]);var r=arguments.length-2;if(r===1)i.children=l;else if(1<r){for(var n=Array(r),d=0;d<r;d++)n[d]=arguments[d+2];i.children=n}if(a&&a.defaultProps)for(t in r=a.defaultProps,r)i[t]===void 0&&(i[t]=r[t]);return cr(a,u,i)};Z.createRef=function(){return{current:null}};Z.forwardRef=function(a){return{$$typeof:yI,render:a}};Z.isValidElement=mr;Z.lazy=function(a){return{$$typeof:to,_payload:{_status:-1,_result:a},_init:CI}};Z.memo=function(a,e){return{$$typeof:gI,type:a,compare:e===void 0?null:e}};Z.startTransition=function(a){var e=E.T,l={};E.T=l;try{var t=a(),i=E.S;i!==null&&i(l,t),typeof t=="object"&&t!==null&&typeof t.then=="function"&&t.then(dr,lo)}catch(u){lo(u)}finally{e!==null&&l.types!==null&&(e.types=l.types),E.T=e}};Z.unstable_useCacheRefresh=function(){return E.H.useCacheRefresh()};Z.use=function(a){return E.H.use(a)};Z.useActionState=function(a,e,l){return E.H.useActionState(a,e,l)};Z.useCallback=function(a,e){return E.H.useCallback(a,e)};Z.useContext=function(a){return E.H.useContext(a)};Z.useDebugValue=function(){};Z.useDeferredValue=function(a,e){return E.H.useDeferredValue(a,e)};Z.useEffect=function(a,e){return E.H.useEffect(a,e)};Z.useEffectEvent=function(a){return E.H.useEffectEvent(a)};Z.useId=function(){return E.H.useId()};Z.useImperativeHandle=function(a,e,l){return E.H.useImperativeHandle(a,e,l)};Z.useInsertionEffect=function(a,e){return E.H.useInsertionEffect(a,e)};Z.useLayoutEffect=function(a,e){return E.H.useLayoutEffect(a,e)};Z.useMemo=function(a,e){return E.H.useMemo(a,e)};Z.useOptimistic=function(a,e){return E.H.useOptimistic(a,e)};Z.useReducer=function(a,e,l){return E.H.useReducer(a,e,l)};Z.useRef=function(a){return E.H.useRef(a)};Z.useState=function(a){return E.H.useState(a)};Z.useSyncExternalStore=function(a,e,l){return E.H.useSyncExternalStore(a,e,l)};Z.useTransition=function(){return E.H.useTransition()};Z.version="19.2.6"});var rl=le((Sp,fo)=>{"use strict";fo.exports=so()});var vo=le(V=>{"use strict";function hr(a,e){var l=a.length;a.push(e);a:for(;0<l;){var t=l-1>>>1,i=a[t];if(0<Ai(i,e))a[t]=e,a[l]=i,l=t;else break a}}function te(a){return a.length===0?null:a[0]}function ji(a){if(a.length===0)return null;var e=a[0],l=a.pop();if(l!==e){a[0]=l;a:for(var t=0,i=a.length,u=i>>>1;t<u;){var r=2*(t+1)-1,n=a[r],d=r+1,f=a[d];if(0>Ai(n,l))d<i&&0>Ai(f,n)?(a[t]=f,a[d]=l,t=d):(a[t]=n,a[r]=l,t=r);else if(d<i&&0>Ai(f,l))a[t]=f,a[d]=l,t=d;else break a}}return e}function Ai(a,e){var l=a.sortIndex-e.sortIndex;return l!==0?l:a.id-e.id}V.unstable_now=void 0;typeof performance=="object"&&typeof performance.now=="function"?(po=performance,V.unstable_now=function(){return po.now()}):(pr=Date,go=pr.now(),V.unstable_now=function(){return pr.now()-go});var po,pr,go,se=[],Ae=[],GI=1,Ra=null,pa=3,Lr=!1,vt=!1,zt=!1,Sr=!1,Lo=typeof setTimeout=="function"?setTimeout:null,So=typeof clearTimeout=="function"?clearTimeout:null,bo=typeof setImmediate<"u"?setImmediate:null;function Ti(a){for(var e=te(Ae);e!==null;){if(e.callback===null)ji(Ae);else if(e.startTime<=a)ji(Ae),e.sortIndex=e.expirationTime,hr(se,e);else break;e=te(Ae)}}function xr(a){if(zt=!1,Ti(a),!vt)if(te(se)!==null)vt=!0,Tl||(Tl=!0,Al());else{var e=te(Ae);e!==null&&Cr(xr,e.startTime-a)}}var Tl=!1,Zt=-1,xo=5,Co=-1;function Mo(){return Sr?!0:!(V.unstable_now()-Co<xo)}function gr(){if(Sr=!1,Tl){var a=V.unstable_now();Co=a;var e=!0;try{a:{vt=!1,zt&&(zt=!1,So(Zt),Zt=-1),Lr=!0;var l=pa;try{e:{for(Ti(a),Ra=te(se);Ra!==null&&!(Ra.expirationTime>a&&Mo());){var t=Ra.callback;if(typeof t=="function"){Ra.callback=null,pa=Ra.priorityLevel;var i=t(Ra.expirationTime<=a);if(a=V.unstable_now(),typeof i=="function"){Ra.callback=i,Ti(a),e=!0;break e}Ra===te(se)&&ji(se),Ti(a)}else ji(se);Ra=te(se)}if(Ra!==null)e=!0;else{var u=te(Ae);u!==null&&Cr(xr,u.startTime-a),e=!1}}break a}finally{Ra=null,pa=l,Lr=!1}e=void 0}}finally{e?Al():Tl=!1}}}var Al;typeof bo=="function"?Al=function(){bo(gr)}:typeof MessageChannel<"u"?(br=new MessageChannel,ho=br.port2,br.port1.onmessage=gr,Al=function(){ho.postMessage(null)}):Al=function(){Lo(gr,0)};var br,ho;function Cr(a,e){Zt=Lo(function(){a(V.unstable_now())},e)}V.unstable_IdlePriority=5;V.unstable_ImmediatePriority=1;V.unstable_LowPriority=4;V.unstable_NormalPriority=3;V.unstable_Profiling=null;V.unstable_UserBlockingPriority=2;V.unstable_cancelCallback=function(a){a.callback=null};V.unstable_forceFrameRate=function(a){0>a||125<a?console.error("forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"):xo=0<a?Math.floor(1e3/a):5};V.unstable_getCurrentPriorityLevel=function(){return pa};V.unstable_next=function(a){switch(pa){case 1:case 2:case 3:var e=3;break;default:e=pa}var l=pa;pa=e;try{return a()}finally{pa=l}};V.unstable_requestPaint=function(){Sr=!0};V.unstable_runWithPriority=function(a,e){switch(a){case 1:case 2:case 3:case 4:case 5:break;default:a=3}var l=pa;pa=a;try{return e()}finally{pa=l}};V.unstable_scheduleCallback=function(a,e,l){var t=V.unstable_now();switch(typeof l=="object"&&l!==null?(l=l.delay,l=typeof l=="number"&&0<l?t+l:t):l=t,a){case 1:var i=-1;break;case 2:i=250;break;case 5:i=1073741823;break;case 4:i=1e4;break;default:i=5e3}return i=l+i,a={id:GI++,callback:e,priorityLevel:a,startTime:l,expirationTime:i,sortIndex:-1},l>t?(a.sortIndex=l,hr(Ae,a),te(se)===null&&a===te(Ae)&&(zt?(So(Zt),Zt=-1):zt=!0,Cr(xr,l-t))):(a.sortIndex=i,hr(se,a),vt||Lr||(vt=!0,Tl||(Tl=!0,Al()))),a};V.unstable_shouldYield=Mo;V.unstable_wrapCallback=function(a){var e=pa;return function(){var l=pa;pa=e;try{return a.apply(this,arguments)}finally{pa=l}}}});var Zo=le((og,zo)=>{"use strict";zo.exports=vo()});var Do=le(ba=>{"use strict";var PI=rl();function Bo(a){var e="https://react.dev/errors/"+a;if(1<arguments.length){e+="?args[]="+encodeURIComponent(arguments[1]);for(var l=2;l<arguments.length;l++)e+="&args[]="+encodeURIComponent(arguments[l])}return"Minified React error #"+a+"; visit "+e+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function Te(){}var ga={d:{f:Te,r:function(){throw Error(Bo(522))},D:Te,C:Te,L:Te,m:Te,X:Te,S:Te,M:Te},p:0,findDOMNode:null},wI=Symbol.for("react.portal");function NI(a,e,l){var t=3<arguments.length&&arguments[3]!==void 0?arguments[3]:null;return{$$typeof:wI,key:t==null?null:""+t,children:a,containerInfo:e,implementation:l}}var Bt=PI.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;function Hi(a,e){if(a==="font")return"";if(typeof e=="string")return e==="use-credentials"?e:""}ba.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE=ga;ba.createPortal=function(a,e){var l=2<arguments.length&&arguments[2]!==void 0?arguments[2]:null;if(!e||e.nodeType!==1&&e.nodeType!==9&&e.nodeType!==11)throw Error(Bo(299));return NI(a,e,null,l)};ba.flushSync=function(a){var e=Bt.T,l=ga.p;try{if(Bt.T=null,ga.p=2,a)return a()}finally{Bt.T=e,ga.p=l,ga.d.f()}};ba.preconnect=function(a,e){typeof a=="string"&&(e?(e=e.crossOrigin,e=typeof e=="string"?e==="use-credentials"?e:"":void 0):e=null,ga.d.C(a,e))};ba.prefetchDNS=function(a){typeof a=="string"&&ga.d.D(a)};ba.preinit=function(a,e){if(typeof a=="string"&&e&&typeof e.as=="string"){var l=e.as,t=Hi(l,e.crossOrigin),i=typeof e.integrity=="string"?e.integrity:void 0,u=typeof e.fetchPriority=="string"?e.fetchPriority:void 0;l==="style"?ga.d.S(a,typeof e.precedence=="string"?e.precedence:void 0,{crossOrigin:t,integrity:i,fetchPriority:u}):l==="script"&&ga.d.X(a,{crossOrigin:t,integrity:i,fetchPriority:u,nonce:typeof e.nonce=="string"?e.nonce:void 0})}};ba.preinitModule=function(a,e){if(typeof a=="string")if(typeof e=="object"&&e!==null){if(e.as==null||e.as==="script"){var l=Hi(e.as,e.crossOrigin);ga.d.M(a,{crossOrigin:l,integrity:typeof e.integrity=="string"?e.integrity:void 0,nonce:typeof e.nonce=="string"?e.nonce:void 0})}}else e==null&&ga.d.M(a)};ba.preload=function(a,e){if(typeof a=="string"&&typeof e=="object"&&e!==null&&typeof e.as=="string"){var l=e.as,t=Hi(l,e.crossOrigin);ga.d.L(a,l,{crossOrigin:t,integrity:typeof e.integrity=="string"?e.integrity:void 0,nonce:typeof e.nonce=="string"?e.nonce:void 0,type:typeof e.type=="string"?e.type:void 0,fetchPriority:typeof e.fetchPriority=="string"?e.fetchPriority:void 0,referrerPolicy:typeof e.referrerPolicy=="string"?e.referrerPolicy:void 0,imageSrcSet:typeof e.imageSrcSet=="string"?e.imageSrcSet:void 0,imageSizes:typeof e.imageSizes=="string"?e.imageSizes:void 0,media:typeof e.media=="string"?e.media:void 0})}};ba.preloadModule=function(a,e){if(typeof a=="string")if(e){var l=Hi(e.as,e.crossOrigin);ga.d.m(a,{as:typeof e.as=="string"&&e.as!=="script"?e.as:void 0,crossOrigin:l,integrity:typeof e.integrity=="string"?e.integrity:void 0})}else ga.d.m(a)};ba.requestFormReset=function(a){ga.d.r(a)};ba.unstable_batchedUpdates=function(a,e){return a(e)};ba.useFormState=function(a,e,l){return Bt.H.useFormState(a,e,l)};ba.useFormStatus=function(){return Bt.H.useHostTransitionStatus()};ba.version="19.2.6"});var jo=le((fg,To)=>{"use strict";function Ao(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>"u"||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!="function"))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(Ao)}catch(a){console.error(a)}}Ao(),To.exports=Do()});var Fm=le(ur=>{"use strict";var da=Zo(),rf=rl(),WI=jo();function g(a){var e="https://react.dev/errors/"+a;if(1<arguments.length){e+="?args[]="+encodeURIComponent(arguments[1]);for(var l=2;l<arguments.length;l++)e+="&args[]="+encodeURIComponent(arguments[l])}return"Minified React error #"+a+"; visit "+e+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}function nf(a){return!(!a||a.nodeType!==1&&a.nodeType!==9&&a.nodeType!==11)}function ki(a){var e=a,l=a;if(a.alternate)for(;e.return;)e=e.return;else{a=e;do e=a,(e.flags&4098)!==0&&(l=e.return),a=e.return;while(a)}return e.tag===3?l:null}function df(a){if(a.tag===13){var e=a.memoizedState;if(e===null&&(a=a.alternate,a!==null&&(e=a.memoizedState)),e!==null)return e.dehydrated}return null}function of(a){if(a.tag===31){var e=a.memoizedState;if(e===null&&(a=a.alternate,a!==null&&(e=a.memoizedState)),e!==null)return e.dehydrated}return null}function Ho(a){if(ki(a)!==a)throw Error(g(188))}function RI(a){var e=a.alternate;if(!e){if(e=ki(a),e===null)throw Error(g(188));return e!==a?null:a}for(var l=a,t=e;;){var i=l.return;if(i===null)break;var u=i.alternate;if(u===null){if(t=i.return,t!==null){l=t;continue}break}if(i.child===u.child){for(u=i.child;u;){if(u===l)return Ho(i),a;if(u===t)return Ho(i),e;u=u.sibling}throw Error(g(188))}if(l.return!==t.return)l=i,t=u;else{for(var r=!1,n=i.child;n;){if(n===l){r=!0,l=i,t=u;break}if(n===t){r=!0,t=i,l=u;break}n=n.sibling}if(!r){for(n=u.child;n;){if(n===l){r=!0,l=u,t=i;break}if(n===t){r=!0,t=u,l=i;break}n=n.sibling}if(!r)throw Error(g(189))}}if(l.alternate!==t)throw Error(g(190))}if(l.tag!==3)throw Error(g(188));return l.stateNode.current===l?a:e}function sf(a){var e=a.tag;if(e===5||e===26||e===27||e===6)return a;for(a=a.child;a!==null;){if(e=sf(a),e!==null)return e;a=a.sibling}return null}var q=Object.assign,YI=Symbol.for("react.element"),Gi=Symbol.for("react.transitional.element"),wt=Symbol.for("react.portal"),Nl=Symbol.for("react.fragment"),ff=Symbol.for("react.strict_mode"),un=Symbol.for("react.profiler"),cf=Symbol.for("react.consumer"),ge=Symbol.for("react.context"),ad=Symbol.for("react.forward_ref"),rn=Symbol.for("react.suspense"),nn=Symbol.for("react.suspense_list"),ed=Symbol.for("react.memo"),je=Symbol.for("react.lazy"),dn=Symbol.for("react.activity"),UI=Symbol.for("react.memo_cache_sentinel"),Go=Symbol.iterator;function Dt(a){return a===null||typeof a!="object"?null:(a=Go&&a[Go]||a["@@iterator"],typeof a=="function"?a:null)}var XI=Symbol.for("react.client.reference");function on(a){if(a==null)return null;if(typeof a=="function")return a.$$typeof===XI?null:a.displayName||a.name||null;if(typeof a=="string")return a;switch(a){case Nl:return"Fragment";case un:return"Profiler";case ff:return"StrictMode";case rn:return"Suspense";case nn:return"SuspenseList";case dn:return"Activity"}if(typeof a=="object")switch(a.$$typeof){case wt:return"Portal";case ge:return a.displayName||"Context";case cf:return(a._context.displayName||"Context")+".Consumer";case ad:var e=a.render;return a=a.displayName,a||(a=e.displayName||e.name||"",a=a!==""?"ForwardRef("+a+")":"ForwardRef"),a;case ed:return e=a.displayName||null,e!==null?e:on(a.type)||"Memo";case je:e=a._payload,a=a._init;try{return on(a(e))}catch{}}return null}var Nt=Array.isArray,C=rf.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,w=WI.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE,cl={pending:!1,data:null,method:null,action:null},sn=[],Wl=-1;function de(a){return{current:a}}function fa(a){0>Wl||(a.current=sn[Wl],sn[Wl]=null,Wl--)}function X(a,e){Wl++,sn[Wl]=a.current,a.current=e}var ne=de(null),ei=de(null),Oe=de(null),Iu=de(null);function ku(a,e){switch(X(Oe,e),X(ei,a),X(ne,null),e.nodeType){case 9:case 11:a=(a=e.documentElement)&&(a=a.namespaceURI)?Us(a):0;break;default:if(a=e.tagName,e=e.namespaceURI)e=Us(e),a=Tm(e,a);else switch(a){case"svg":a=1;break;case"math":a=2;break;default:a=0}}fa(ne),X(ne,a)}function tt(){fa(ne),fa(ei),fa(Oe)}function fn(a){a.memoizedState!==null&&X(Iu,a);var e=ne.current,l=Tm(e,a.type);e!==l&&(X(ei,a),X(ne,l))}function yu(a){ei.current===a&&(fa(ne),fa(ei)),Iu.current===a&&(fa(Iu),ci._currentValue=cl)}var Mr,Po;function dl(a){if(Mr===void 0)try{throw Error()}catch(l){var e=l.stack.trim().match(/\n( *(at )?)/);Mr=e&&e[1]||"",Po=-1<l.stack.indexOf(`
     at`)?" (<anonymous>)":-1<l.stack.indexOf("@")?"@unknown:0:0":""}return`
 `+Mr+a+Po}var vr=!1;function zr(a,e){if(!a||vr)return"";vr=!0;var l=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var t={DetermineComponentFrameRoot:function(){try{if(e){var p=function(){throw Error()};if(Object.defineProperty(p.prototype,"props",{set:function(){throw Error()}}),typeof Reflect=="object"&&Reflect.construct){try{Reflect.construct(p,[])}catch(I){var m=I}Reflect.construct(a,[],p)}else{try{p.call()}catch(I){m=I}a.call(p.prototype)}}else{try{throw Error()}catch(I){m=I}(p=a())&&typeof p.catch=="function"&&p.catch(function(){})}}catch(I){if(I&&m&&typeof I.stack=="string")return[I.stack,m.stack]}return[null,null]}};t.DetermineComponentFrameRoot.displayName="DetermineComponentFrameRoot";var i=Object.getOwnPropertyDescriptor(t.DetermineComponentFrameRoot,"name");i&&i.configurable&&Object.defineProperty(t.DetermineComponentFrameRoot,"name",{value:"DetermineComponentFrameRoot"});var u=t.DetermineComponentFrameRoot(),r=u[0],n=u[1];if(r&&n){var d=r.split(`
 `),f=n.split(`
@@ -13723,7 +13723,607 @@ Relocation: mant\u0131ksal < limit \u2192 fiziksel = relocation + mant\u0131ksal
 Sayfalama: PTBR (tablo ba\u015F\u0131), sayfa no < PTLR (tablo boyutu)`,115:`EAT = \u03B1 \xD7 m + (1 \u2212 \u03B1) \xD7 2m
 (TLB s\xFCresi \u03B5 verilirse: \u03B1 \xD7 (\u03B5 + m) + (1 \u2212 \u03B1) \xD7 (\u03B5 + 2m))
 %80: 0,80 \xD7 10 + 0,20 \xD7 20 = 12 ns  (%20 yava\u015Flama)
-%99: 0,99 \xD7 10 + 0,01 \xD7 20 = 10,1 ns  (%1 yava\u015Flama)`};function mp({lines:a,update:e}){let[l,t]=(0,aa.useState)("");function i(u){let r=new DOMPoint(u.clientX,u.clientY).matrixTransform(u.currentTarget.getScreenCTM().inverse());return Math.round(r.x)+" "+Math.round(r.y)}return(0,b.jsxs)("div",{className:"os-pad",children:[(0,b.jsx)("svg",{viewBox:"0 0 600 350","aria-label":"\xC7izim alan\u0131",role:"img",onPointerDown:u=>{u.isPrimary&&(u.currentTarget.setPointerCapture(u.pointerId),t("M"+i(u)+"l0 0"))},onPointerMove:u=>{if(u.currentTarget.hasPointerCapture(u.pointerId)){let r="L"+i(u);t(n=>n+r)}},onPointerUp:u=>{l&&u.isPrimary&&(e([...a,l]),t(""))},onPointerCancel:()=>t(""),children:(0,b.jsxs)("g",{fill:"none",stroke:"currentColor",strokeWidth:"3",strokeLinecap:"round",strokeLinejoin:"round",children:[a.map((u,r)=>(0,b.jsx)("path",{d:u},r)),l&&(0,b.jsx)("path",{d:l})]})}),(0,b.jsxs)("button",{type:"button",disabled:!a.length,onClick:()=>e(a.slice(0,-1)),children:[(0,b.jsx)(Ct,{size:16})," Geri al"]})]})}function Ip({item:a}){let e=(0,aa.useRef)(null),l=(0,b.jsx)("img",{alt:a.title+" \xB7 \xE7\xF6z\xFCm \xE7izimi",className:[66,84,92,104].includes(a.n)?"compact-figure":"",src:gp[a.n]});return(0,b.jsxs)(b.Fragment,{children:[(0,b.jsx)("button",{type:"button",className:"os-figure","aria-label":"\xC7\xF6z\xFCm \xE7izimini b\xFCy\xFCt",onClick:()=>e.current?.showModal(),children:l}),(0,b.jsxs)("dialog",{className:"os-zoom",ref:e,children:[(0,b.jsx)("button",{type:"button","aria-label":"Kapat",onClick:()=>e.current?.close(),children:(0,b.jsx)(Mt,{})}),(0,b.jsx)("div",{children:l})]})]})}function yp({item:a,draft:e,save:l,move:t,back:i,last:u}){let r="chapter"in a,[n,d]=(0,aa.useState)(!0),[f,k]=(0,aa.useState)(!1),[p,m]=(0,aa.useState)(a.n===92||!!e.lines?.length),I=(0,aa.useRef)(null),L=f&&e.selected!==void 0,x=!!e.text?.trim()||!!e.lines?.length;(0,aa.useEffect)(()=>{if(f&&I.current){let s=I.current,o=s.parentElement,c=()=>{let h=s.getBoundingClientRect(),v=o.getBoundingClientRect();h.bottom>v.bottom&&h.top>v.top+12&&(o.scrollTop+=h.top-v.top-12)};c();let y=s.querySelector("img");if(y&&!y.complete)return y.addEventListener("load",c,{once:!0}),()=>y.removeEventListener("load",c)}},[f]);function D(s){l({...e,done:!0,selected:s}),k(!0)}return(0,aa.useEffect)(()=>{function s(o){if(!(o.metaKey||o.altKey||o.ctrlKey||o.repeat||document.querySelector("dialog[open]")||o.target.closest("textarea,input,select,[role=dialog]"))){if(o.key==="Escape"&&i(),["ArrowDown","ArrowUp","ArrowLeft","ArrowRight"].includes(o.key)){o.preventDefault();let c=o.key==="ArrowLeft"||o.key==="ArrowRight";o.key==="ArrowUp"||o.key==="ArrowLeft"?t(-1,c):u||t(1,c)}if(f&&o.key==="Enter"&&!o.target.closest("button")&&(o.preventDefault(),t(1)),n&&!f&&/^[a-e1-5]$/i.test(o.key)){let c="abcde12345".indexOf(o.key.toLowerCase())%5;D(c)}}}return window.addEventListener("keydown",s),()=>window.removeEventListener("keydown",s)}),(0,b.jsxs)("article",{"data-card-id":a.n,className:"os-article",children:[(0,b.jsxs)("div",{"data-feed-scroll":!0,children:[(0,b.jsx)("section",{"aria-label":"Soru veya Konu",children:(0,b.jsx)("div",{children:a.question})}),!n&&(0,b.jsxs)("div",{className:"os-writing",children:[(0,b.jsx)("textarea",{"aria-label":"Yaz\u0131l\u0131 cevab\u0131n",rows:5,placeholder:"Cevab\u0131n\u0131 s\u0131navda yazaca\u011F\u0131n gibi yaz\u2026",value:e.text||"",readOnly:f,onChange:s=>l({...e,text:s.target.value,done:!1,selected:void 0}),onKeyDown:s=>{(s.metaKey||s.ctrlKey)&&s.key==="Enter"&&x&&!f&&D()}}),cp.has(a.n)&&!p&&!f&&(0,b.jsxs)("button",{type:"button",className:"os-link",onClick:()=>m(!0),children:[(0,b.jsx)(De,{size:16})," \xC7izim ekle"]}),p&&(!f||!!e.lines?.length)&&(0,b.jsx)(mp,{lines:e.lines||[],update:s=>l({...e,lines:s})})]}),n&&(0,b.jsx)("div",{className:"akis-secenekler",role:"group","aria-label":"\u015E\u0131klar",children:a.choices.map((s,o)=>(0,b.jsxs)("button",{type:"button",className:"akis-secenek","data-option":o,disabled:f,"data-durum":f?o===a.correct?"dogru":o===e.selected?"yanlis":"sonuk":void 0,onClick:()=>D(o),children:[(0,b.jsx)("b",{className:"akis-no",children:"ABCDE"[o]}),(0,b.jsx)("span",{children:s})]},o))}),f&&(0,b.jsxs)("div",{ref:I,className:"test-sonuc",role:"status","data-correct":L&&e.selected===a.correct,children:[(0,b.jsx)("strong",{children:L?e.selected===a.correct?"Do\u011Fru!":`Yanl\u0131\u015F. Do\u011Fru yan\u0131t ${"ABCDE"[a.correct]}. `:"\xD6rnek s\u0131nav cevab\u0131"}),!r&&L&&e.selected!==a.correct&&(0,b.jsx)("p",{className:"os-reason",children:a.why[e.selected]}),!r&&(0,b.jsx)("h3",{children:"S\u0131navda yaz\u0131lacak cevap"}),(0,b.jsx)("p",{className:"os-answer",children:a.answer}),!r&&aI[a.n]&&(0,b.jsx)("pre",{children:aI[a.n]}),!r&&a.figure&&(0,b.jsx)(Ip,{item:a}),(0,b.jsx)("button",{className:"os-link",type:"button",onClick:()=>{k(!1)},children:n?"Tekrar dene":"Cevab\u0131ma d\xF6n"})]})]}),(0,b.jsxs)("footer",{className:"os-actions",children:[!r&&!f&&(0,b.jsx)("button",{className:"os-link",type:"button",onClick:()=>d(!n),children:n?"Yazarak cevapla":"\u015E\u0131klar\u0131 g\xF6ster"}),!n&&!f&&(0,b.jsx)("button",{className:"test-gec",type:"button",disabled:!x,onClick:()=>D(),children:"Kar\u015F\u0131la\u015Ft\u0131r"}),f&&(0,b.jsxs)("button",{className:"test-gec","data-next":!0,type:"button",onClick:()=>t(1),children:[u?"Ders se\xE7imine d\xF6n":"Sonraki soru",(0,b.jsx)(St,{size:18})]})]})]})}function lI({userId:a,start:e,close:l,career:t,chooseCourse:i}){return t===void 0?(0,b.jsxs)("section",{className:"sf os-menu mx-auto w-full","aria-labelledby":"soru-baslik",children:[l&&(0,b.jsxs)("button",{className:"os-link",onClick:l,children:[(0,b.jsx)(Dl,{size:17})," Dersler"]}),(0,b.jsx)("h1",{id:"soru-baslik",children:"Sorular"}),[!1,!0].map(u=>(0,b.jsx)("div",{className:"os-video",children:(0,b.jsxs)("button",{className:"os-start",onClick:()=>i(u),children:[(0,b.jsxs)("span",{children:[(0,b.jsx)("b",{children:u?"Kariyer Y\xF6netimi":"\u0130\u015Fletim Sistemleri"}),(0,b.jsxs)("small",{children:[u?kr.length:yr.length," soru"]})]}),(0,b.jsx)(xt,{size:22})]})},String(u)))]}):(0,b.jsx)(pp,{userId:a,start:e,career:t,back:()=>i()},String(t))}function pp({userId:a,start:e,career:l,back:t}){let i=l?kr:yr,u=l?"Kariyer Y\xF6netimi":"\u0130\u015Fletim Sistemleri",[r,n]=(0,aa.useState)(""),[d,f]=(0,aa.useState)(()=>Math.max(0,i.findIndex(h=>h.n===e))),[k,p]=(0,aa.useState)({}),[m,I]=(0,aa.useState)(!1),L=(l?"derslik:kariyer:v1:":"derslik:video-sorular:v1:")+a,x=(0,aa.useRef)(null),D=(0,aa.useRef)({at:0,sum:0,locked:!1}),s=i[d];(0,aa.useEffect)(()=>{queueMicrotask(()=>{try{let h=localStorage.getItem(L);h&&p(JSON.parse(h))}catch{I(!0)}})},[L]);function o(h){let v={...k,[s.n]:h};p(v);try{localStorage.setItem(L,JSON.stringify(v)),I(!1)}catch{I(!0)}}let c=i.length,y=(0,aa.useCallback)((h,v=!1)=>{d+h>=c?t():d+h>=0&&(n((v?"x":"y")+h),f(d+h))},[c,d,t,f]);return(0,aa.useEffect)(()=>{let h=x.current;if(!h||d<0)return;let v=h.querySelector("[data-feed-scroll]");function S(O,Na){return[O?.closest("textarea"),v].some(K=>K&&(Na>0?K.scrollTop+K.clientHeight<K.scrollHeight-1:K.scrollTop>1))}function z(O){if(O.ctrlKey||document.querySelector("dialog[open]"))return;let Na=Math.abs(O.deltaX)>Math.abs(O.deltaY),_a=Na?O.deltaX:O.deltaY;if(!_a)return;let K=D.current,Kd=performance.now();if((Kd-K.at>145||!K.locked&&_a*K.sum<0)&&(K.sum=0,K.locked=!1),K.at=Kd,K.locked&&K.sum){O.preventDefault();return}if(!Na&&S(O.target,_a)){K.locked=!0,K.sum=0;return}O.preventDefault(),!K.locked&&(K.sum+=_a*(O.deltaMode===1?16:O.deltaMode===2?v.clientHeight:1),Math.abs(K.sum)>=48&&(K.locked=!0,(K.sum<0||d<i.length-1)&&y(K.sum>0?1:-1,Na)))}let M;function H(O){M=void 0,!(O.touches.length!==1||O.target.closest(".os-pad,textarea,dialog"))&&(M={x:O.touches[0].clientX,y:O.touches[0].clientY,top:!S(O.target,-1),bottom:!S(O.target,1)})}function Ka(O){if(!M||O.touches.length)return;let Na=M.y-O.changedTouches[0].clientY,_a=M.x-O.changedTouches[0].clientX;Math.abs(_a)>48&&Math.abs(_a)>Math.abs(Na)*1.25&&(_a<0||d<i.length-1)?y(_a>0?1:-1,!0):Math.abs(Na)>54&&Math.abs(Na)>Math.abs(_a)&&(Na>0&&M.bottom&&d<i.length-1||Na<0&&M.top)&&y(Na>0?1:-1),M=void 0}return h.addEventListener("wheel",z,{passive:!1}),h.addEventListener("touchstart",H,{passive:!0}),h.addEventListener("touchend",Ka),()=>{h.removeEventListener("wheel",z),h.removeEventListener("touchstart",H),h.removeEventListener("touchend",Ka)}},[d,i.length,y]),(0,b.jsx)("div",{className:"akis-kok",children:(0,b.jsxs)("div",{className:"sf test-ekrani os-test","data-direction":r,ref:x,children:[(0,b.jsxs)("header",{children:[(0,b.jsxs)("button",{"aria-label":"Ders se\xE7imine d\xF6n",onClick:t,children:[(0,b.jsx)(Dl,{})," ",u]}),(0,b.jsxs)("span",{className:"test-sayac",children:[(0,b.jsx)("b",{children:d+1})," / ",i.length]})]}),(0,b.jsx)("div",{className:"sf-cubuk",children:(0,b.jsx)("i",{style:{width:100*(d+1)/i.length+"%"}})}),m&&(0,b.jsx)("small",{role:"alert",children:"Cevab\u0131n bu taray\u0131c\u0131ya kaydedilemedi."}),(0,b.jsx)(yp,{item:s,draft:k[s.n]||{},save:o,move:y,back:t,last:d===i.length-1},s.n)]})})}var gp={92:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjk0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIj4KIDxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjk0IiByeD0iMTYiIGZpbGw9IiMxODIxMmUiLz4KIDxkZWZzPjxtYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI2IiByZWZZPSIzLjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw3IDMuNSAwIDdaIiBmaWxsPSIjYWFjNmZmIi8+PC9tYXJrZXI+PC9kZWZzPjx0ZXh0IHg9IjIwMCIgeT0iMjkiIGZpbGw9IiNhYWM2ZmYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI2MDAiPlRlayDDtnJuZWtsaSBrYXluYWtsYXJkYSBiZWtsZW1lIMOnZXZyaW1pPC90ZXh0PjxjaXJjbGUgY3g9IjYzIiBjeT0iOTAiIHI9IjI5IiBmaWxsPSIjMjUzNDQ4IiBzdHJva2U9IiNhYWM2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYzIiB5PSI5NiIgZmlsbD0iI2Y4ZjhmNSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCI+UDE8L3RleHQ+PGNpcmNsZSBjeD0iMzM3IiBjeT0iMjA4IiByPSIyOSIgZmlsbD0iIzI1MzQ0OCIgc3Ryb2tlPSIjYWFjNmZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMzciIHk9IjIxNCIgZmlsbD0iI2Y4ZjhmNSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCI+UDI8L3RleHQ+PHJlY3QgeD0iMzA1IiB5PSI2NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjUwIiByeD0iOCIgZmlsbD0iIzYyNGMzMiIvPjx0ZXh0IHg9IjMzNyIgeT0iOTEiIGZpbGw9IiNmZmNmODYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI1MDAiPlIxPC90ZXh0PjxjaXJjbGUgY3g9IjMzNyIgY3k9IjEwMyIgcj0iNCIgZmlsbD0iI2ZmY2Y4NiIvPjxyZWN0IHg9IjMxIiB5PSIxODMiIHdpZHRoPSI2NCIgaGVpZ2h0PSI1MCIgcng9IjgiIGZpbGw9IiM2MjRjMzIiLz48dGV4dCB4PSI2MyIgeT0iMjA5IiBmaWxsPSIjZmZjZjg2IiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNTAwIj5SMjwvdGV4dD48Y2lyY2xlIGN4PSI2MyIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iI2ZmY2Y4NiIvPjxwYXRoIGQ9Ik05NiA5MEgyOTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2FhYzZmZiIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIyMDAiIHk9Ijc5IiBmaWxsPSIjZjhmOGY1IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNTAwIj7EsHN0ZWs8L3RleHQ+PHBhdGggZD0iTTMzNyAxMTdWMTc0IiBmaWxsPSJub25lIiBzdHJva2U9IiNhYWM2ZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtZGFzaGFycmF5PSJub25lIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjI5NyIgeT0iMTUxIiBmaWxsPSIjZjhmOGY1IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNTAwIj5UYWhzaXM8L3RleHQ+PHBhdGggZD0iTTMwNCAyMDhIMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNhYWM2ZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMjAwIiB5PSIxOTciIGZpbGw9IiNmOGY4ZjUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI1MDAiPsSwc3RlazwvdGV4dD48cGF0aCBkPSJNNjMgMTgwVjEyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYWFjNmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWRhc2hhcnJheT0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIxMDYiIHk9IjE1MSIgZmlsbD0iI2Y4ZjhmNSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjUwMCI+VGFoc2lzPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjczIiBmaWxsPSIjZmZjZjg2IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNTAwIj5QMSB2ZSBQMiBiaXJiaXJpbmluIGtheW5hxJ/EsW7EsSBiZWtsaXlvci48L3RleHQ+Cjwvc3ZnPgo="};function bp(){let[a,e]=(0,aa.useState)();return(0,b.jsx)(lI,{career:a,chooseCourse:e,userId:"public"})}(0,tI.createRoot)(document.querySelector("#root")).render((0,b.jsx)(bp,{}));})();
+%99: 0,99 \xD7 10 + 0,01 \xD7 20 = 10,1 ns  (%1 yava\u015Flama)`};function mp({lines:a,update:e}){let[l,t]=(0,aa.useState)("");function i(u){let r=new DOMPoint(u.clientX,u.clientY).matrixTransform(u.currentTarget.getScreenCTM().inverse());return Math.round(r.x)+" "+Math.round(r.y)}return(0,b.jsxs)("div",{className:"os-pad",children:[(0,b.jsx)("svg",{viewBox:"0 0 600 350","aria-label":"\xC7izim alan\u0131",role:"img",onPointerDown:u=>{u.isPrimary&&(u.currentTarget.setPointerCapture(u.pointerId),t("M"+i(u)+"l0 0"))},onPointerMove:u=>{if(u.currentTarget.hasPointerCapture(u.pointerId)){let r="L"+i(u);t(n=>n+r)}},onPointerUp:u=>{l&&u.isPrimary&&(e([...a,l]),t(""))},onPointerCancel:()=>t(""),children:(0,b.jsxs)("g",{fill:"none",stroke:"currentColor",strokeWidth:"3",strokeLinecap:"round",strokeLinejoin:"round",children:[a.map((u,r)=>(0,b.jsx)("path",{d:u},r)),l&&(0,b.jsx)("path",{d:l})]})}),(0,b.jsxs)("button",{type:"button",disabled:!a.length,onClick:()=>e(a.slice(0,-1)),children:[(0,b.jsx)(Ct,{size:16})," Geri al"]})]})}function Ip({item:a}){let e=(0,aa.useRef)(null),l=(0,b.jsx)("img",{alt:a.title+" \xB7 \xE7\xF6z\xFCm \xE7izimi",className:[66,84,92,104].includes(a.n)?"compact-figure":"",src:gp[a.n]});return(0,b.jsxs)(b.Fragment,{children:[(0,b.jsx)("button",{type:"button",className:"os-figure","aria-label":"\xC7\xF6z\xFCm \xE7izimini b\xFCy\xFCt",onClick:()=>e.current?.showModal(),children:l}),(0,b.jsxs)("dialog",{className:"os-zoom",ref:e,children:[(0,b.jsx)("button",{type:"button","aria-label":"Kapat",onClick:()=>e.current?.close(),children:(0,b.jsx)(Mt,{})}),(0,b.jsx)("div",{children:l})]})]})}function yp({item:a,draft:e,save:l,move:t,back:i,last:u}){let r="chapter"in a,[n,d]=(0,aa.useState)(!0),[f,k]=(0,aa.useState)(!1),[p,m]=(0,aa.useState)(a.n===92||!!e.lines?.length),I=(0,aa.useRef)(null),L=f&&e.selected!==void 0,x=!!e.text?.trim()||!!e.lines?.length;(0,aa.useEffect)(()=>{if(f&&I.current){let s=I.current,o=s.parentElement,c=()=>{let h=s.getBoundingClientRect(),v=o.getBoundingClientRect();h.bottom>v.bottom&&h.top>v.top+12&&(o.scrollTop+=h.top-v.top-12)};c();let y=s.querySelector("img");if(y&&!y.complete)return y.addEventListener("load",c,{once:!0}),()=>y.removeEventListener("load",c)}},[f]);function D(s){l({...e,done:!0,selected:s}),k(!0)}return(0,aa.useEffect)(()=>{function s(o){if(!(o.metaKey||o.altKey||o.ctrlKey||o.repeat||document.querySelector("dialog[open]")||o.target.closest("textarea,input,select,[role=dialog]"))){if(o.key==="Escape"&&i(),["ArrowDown","ArrowUp","ArrowLeft","ArrowRight"].includes(o.key)){o.preventDefault();let c=o.key==="ArrowLeft"||o.key==="ArrowRight";o.key==="ArrowUp"||o.key==="ArrowLeft"?t(-1,c):u||t(1,c)}if(f&&o.key==="Enter"&&!o.target.closest("button")&&(o.preventDefault(),t(1)),n&&!f&&/^[a-e1-5]$/i.test(o.key)){let c="abcde12345".indexOf(o.key.toLowerCase())%5;D(c)}}}return window.addEventListener("keydown",s),()=>window.removeEventListener("keydown",s)}),(0,b.jsxs)("article",{"data-card-id":a.n,className:"os-article",children:[(0,b.jsxs)("div",{"data-feed-scroll":!0,children:[(0,b.jsx)("section",{"aria-label":"Soru veya Konu",children:(0,b.jsx)("div",{children:a.question})}),!n&&(0,b.jsxs)("div",{className:"os-writing",children:[(0,b.jsx)("textarea",{"aria-label":"Yaz\u0131l\u0131 cevab\u0131n",rows:5,placeholder:"Cevab\u0131n\u0131 s\u0131navda yazaca\u011F\u0131n gibi yaz\u2026",value:e.text||"",readOnly:f,onChange:s=>l({...e,text:s.target.value,done:!1,selected:void 0}),onKeyDown:s=>{(s.metaKey||s.ctrlKey)&&s.key==="Enter"&&x&&!f&&D()}}),cp.has(a.n)&&!p&&!f&&(0,b.jsxs)("button",{type:"button",className:"os-link",onClick:()=>m(!0),children:[(0,b.jsx)(De,{size:16})," \xC7izim ekle"]}),p&&(!f||!!e.lines?.length)&&(0,b.jsx)(mp,{lines:e.lines||[],update:s=>l({...e,lines:s})})]}),n&&(0,b.jsx)("div",{className:"akis-secenekler",role:"group","aria-label":"\u015E\u0131klar",children:a.choices.map((s,o)=>(0,b.jsxs)("button",{type:"button",className:"akis-secenek","data-option":o,disabled:f,"data-durum":f?o===a.correct?"dogru":o===e.selected?"yanlis":"sonuk":void 0,onClick:()=>D(o),children:[(0,b.jsx)("b",{className:"akis-no",children:"ABCDE"[o]}),(0,b.jsx)("span",{children:s})]},o))}),f&&(0,b.jsxs)("div",{ref:I,className:"test-sonuc",role:"status","data-correct":L&&e.selected===a.correct,children:[(0,b.jsx)("strong",{children:L?e.selected===a.correct?"Do\u011Fru!":`Yanl\u0131\u015F. Do\u011Fru yan\u0131t ${"ABCDE"[a.correct]}. `:"\xD6rnek s\u0131nav cevab\u0131"}),!r&&L&&e.selected!==a.correct&&(0,b.jsx)("p",{className:"os-reason",children:a.why[e.selected]}),!r&&(0,b.jsx)("h3",{children:"S\u0131navda yaz\u0131lacak cevap"}),a.answer&&(0,b.jsx)("p",{className:"os-answer",children:a.answer}),!r&&aI[a.n]&&(0,b.jsx)("pre",{children:aI[a.n]}),!r&&a.figure&&(0,b.jsx)(Ip,{item:a}),(0,b.jsx)("button",{className:"os-link",type:"button",onClick:()=>{k(!1)},children:n?"Tekrar dene":"Cevab\u0131ma d\xF6n"})]})]}),(0,b.jsxs)("footer",{className:"os-actions",children:[!r&&!f&&(0,b.jsx)("button",{className:"os-link",type:"button",onClick:()=>d(!n),children:n?"Yazarak cevapla":"\u015E\u0131klar\u0131 g\xF6ster"}),!n&&!f&&(0,b.jsx)("button",{className:"test-gec",type:"button",disabled:!x,onClick:()=>D(),children:"Kar\u015F\u0131la\u015Ft\u0131r"}),f&&(0,b.jsxs)("button",{className:"test-gec","data-next":!0,type:"button",onClick:()=>t(1),children:[u?"Ders se\xE7imine d\xF6n":"Sonraki soru",(0,b.jsx)(St,{size:18})]})]})]})}const ethicsTitle="Mesleki Sorumluluk ve Etik",ethicsQuestions=[
+  {
+    "n": 1,
+    "chapter": "Etik",
+    "question": "Bir parçanın bozulma olasılığı çok düşük, ancak bozulursa sonuçları çok ağırdır. Risk değerlendirmesinde ne yapılır?",
+    "choices": [
+      "Yalnızca bozulma olasılığına bakılır.",
+      "Olay nadir olduğu için yok sayılır.",
+      "Olasılığa ve sonucun ağırlığına birlikte bakılır.",
+      "Bozulma gerçekleşene kadar bir şey yapılmaz.",
+      "Yalnızca parçanın fiyatına bakılır."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 2,
+    "chapter": "Etik",
+    "question": "Mühendislik sistemlerinde neden birden fazla güvenlik katmanı (savunma hattı) tasarlanır?",
+    "choices": [
+      "Bir katman devre dışı kaldığında diğer katmanın korumayı sürdürmesi için.",
+      "Tasarımın görsel olarak daha karmaşık ve gelişmiş görünmesi için.",
+      "Doğrulama ve test maliyetlerini tamamen ortadan kaldırmak için.",
+      "Mevzuatın her sistemde zorunlu olarak üç katman şart koşması için.",
+      "Operatörlerin periyodik kontrol yapmasına gerek kalmaması için."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 3,
+    "chapter": "Etik",
+    "question": "Bir üretici, piyasadaki cihazında ciddi bir güvenlik kusuru olduğunu fark ediyor. Mesleki sorumluluk açısından ilk öncelik hangisidir?",
+    "choices": [
+      "Satışlar etkilenmesin diye durumu gizli tutmak.",
+      "Resmî bir yaralanma veya şikâyet kaydı oluşana kadar beklemek.",
+      "Bilgiyi yalnızca şirket ortaklarıyla paylaşmak.",
+      "Kullanıcıları gecikmeden bilgilendirmek ve düzeltici/önleyici faaliyet başlatmak.",
+      "Rakip firmaların nasıl davrandığını izleyip ona göre karar vermek."
+    ],
+    "correct": 3
+  },
+  {
+    "n": 4,
+    "chapter": "Etik",
+    "question": "Kurumsal paydaş (stakeholder) kavramı en kapsayıcı biçimde hangisini ifade eder?",
+    "choices": [
+      "Yalnızca şirketin sermaye sahipleri ve yönetim kurulu.",
+      "Şirketin faaliyetlerinden etkilenen veya faaliyetlerini etkileyebilen tüm kişi ve gruplar.",
+      "Yalnızca vergi idareleri ve denetim kurumları.",
+      "Yalnızca aynı pazarda rekabet eden rakipler.",
+      "Yalnızca ürünü doğrudan satın alan son kullanıcılar."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 5,
+    "chapter": "Etik",
+    "question": "Bir tesis tüm yasal izinlere sahip, ancak komşu yerleşime verdiği gürültü ve emisyon zararını önemsemiyor. Etik açıdan nasıl değerlendirilmelidir?",
+    "choices": [
+      "Sorun yoktur; yasal izin etik sorumluluğu da karşılar.",
+      "Sorun yoktur; bir şirketin tek görevi kâr etmektir.",
+      "Sorun yoktur; etkilenen sakinler isterse başka yere taşınabilir.",
+      "Sorun, ancak yasa değişirse ortaya çıkar.",
+      "Sorun vardır; yasaya uymak yeterli değildir, etkilenenlere zarar vermekten kaçınma sorumluluğu sürer."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 6,
+    "chapter": "Etik",
+    "question": "Bir ürün ambalajında hiçbir ölçüm, standart veya doğrulama sunulmadan “tamamen çevre dostu” yazıyor. Bu uygulamaya ne ad verilir?",
+    "choices": [
+      "Kurumsal hayırseverlik",
+      "Bilgi uçurma (whistleblowing)",
+      "Yeşil aklama (greenwashing)",
+      "Çıkar çatışması",
+      "Kök neden analizi"
+    ],
+    "correct": 2
+  },
+  {
+    "n": 7,
+    "chapter": "Etik",
+    "question": "Mühendislik etiğinde “çıkar çatışması” en doğru nasıl tanımlanır?",
+    "choices": [
+      "Kişisel, mali veya ilişkisel bir çıkarın mesleki yargıyı ve tarafsızlığı etkileme ihtimali taşıması.",
+      "İki mühendisin aynı konuda farklı teknik görüş savunması.",
+      "Çalışan ile amir arasında performans görüşmesi yapılması.",
+      "Şirket iç yönetmeliğindeki bir maddenin sahada uygulanmaması.",
+      "Şirketin bir ihalede düşük puan alması."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 8,
+    "chapter": "Etik",
+    "question": "İhale değerlendirme sürecindeyken bir tedarikçi size yüksek bedelli özel bir tatil paketi teklif ediyor. Uygun yaklaşım nedir?",
+    "choices": [
+      "Kabul etmek ama kayıtlara geçirmemek.",
+      "Nazikçe reddetmek ve durumu yetkili amire veya etik birimine bildirmek.",
+      "Görünürlüğü düşükse kabul etmek.",
+      "Teklifi aile üyelerinden birinin adına kabul ettirmek.",
+      "Karşılığında daha kapsamlı bir teklif istemek."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 9,
+    "chapter": "Etik",
+    "question": "Hiç yapılmamış deney ölçümlerinin rapora gerçek veri gibi yazılması, bilimsel dürüstlük açısından neyi ifade eder?",
+    "choices": [
+      "İntihal",
+      "Disiplinlerarası iş birliği",
+      "Bağımsız hakem değerlendirmesi",
+      "Veri uydurma (fabrikasyon)",
+      "Anlamlı basamak yuvarlama"
+    ],
+    "correct": 3
+  },
+  {
+    "n": 10,
+    "chapter": "Etik",
+    "question": "Mesleki etik bağlamında “bilgi uçurma (whistleblowing)” en doğru nasıl tanımlanır?",
+    "choices": [
+      "Ücret artışı talebini insan kaynaklarına iletmek.",
+      "İhbar süresine uymadan işten ayrılmak.",
+      "Bir ekip arkadaşının başarısını toplantıda övmek.",
+      "Yöneticiden proje liderliği istemek.",
+      "Kamu yararına veya güvenliğe zarar verebilecek bir usulsüzlüğü ya da tehlikeyi, bunu düzeltebilecek yetkili kişi veya mercilere bildirmek."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 11,
+    "chapter": "Etik",
+    "question": "Çalıştığınız sahada acil olmayan ama giderilmesi gereken bir güvenlik kusuru fark ettiniz. Standart ilk adım nedir?",
+    "choices": [
+      "Bulguları belgeleyip ilgili yöneticiye yazılı olarak iletmek.",
+      "Doğrudan ulusal basına demeç vermek.",
+      "Sosyal medyada paylaşmak.",
+      "Sorumluluk almamak için sessiz kalmak.",
+      "Bir sonraki denetim dönemini beklemek."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 12,
+    "chapter": "Etik",
+    "question": "Veri koruma ilkelerinden “veri minimizasyonu” ne anlama gelir?",
+    "choices": [
+      "Tüm verileri süresiz olarak yedeklemek.",
+      "Ham veri setlerini üçüncü taraflara lisanslamak.",
+      "Belirlenen amaç için yalnızca gerekli ve orantılı veriyi toplamak ve işlemek.",
+      "Veri işleme süreçlerini kullanıcıdan gizlemek.",
+      "Dosya boyutunu kayıplı sıkıştırmayla küçültmek."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 13,
+    "chapter": "Etik",
+    "question": "Geçmişte ağırlıklı olarak erkek adayların işe alındığı kayıtlarla eğitilen bir işe alım modeli için hangi risk öne çıkar?",
+    "choices": [
+      "Modelin karar vermede insan olmadığı için tamamen tarafsız davranması.",
+      "Modelin geçmişteki ayrımcı örüntüleri öğrenip yeniden üretmesi.",
+      "Modelin hesaplama süresinin uzaması.",
+      "Modelin bundan sonra yalnızca kadın adayları seçmesi.",
+      "Modelin eğitim verisini kendiliğinden düzeltmesi."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 14,
+    "chapter": "Etik",
+    "question": "Temel risk-fayda çerçevesinde “risk” sayısal olarak en yaygın nasıl ifade edilir?",
+    "choices": [
+      "Olasılık + Sonuç",
+      "Maliyet / Fayda",
+      "Sonuç − Maliyet",
+      "Olasılık × Sonuç",
+      "Yalnızca en kötü senaryonun büyüklüğü"
+    ],
+    "correct": 3
+  },
+  {
+    "n": 15,
+    "chapter": "Etik",
+    "question": "1984 Bhopal faciası bağlamında “derinlemesine savunmanın aşınması” ifadesi hangi durumu en doğru açıklar?",
+    "choices": [
+      "Tesisin tasarımında hiç güvenlik sistemi öngörülmemiş olması.",
+      "Çalışanların tamamının acil durum tatbikatlarından muaf tutulması.",
+      "Bölgede hiçbir kimyasal güvenlik mevzuatının bulunmaması.",
+      "Depolama tankının yalnızca tek bir tahliye hattına sahip olması.",
+      "Bakım aksaklıkları ve maliyet kesintileri yüzünden birden fazla koruma katmanının zamanla işlevsiz kalması."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 16,
+    "chapter": "Etik",
+    "question": "A ve B tasarımlarının yıllık arıza olasılığı %1’dir. A arızalandığında 1 saatlik duruş, B arızalandığında çoklu işçi yaralanması oluşmaktadır. “Olasılık eşitse risk de eşittir” iddiasındaki temel eksiklik nedir?",
+    "choices": [
+      "Eksiklik yoktur; risk yalnızca olasılıkla belirlenir.",
+      "Sonucun şiddeti ve insan sağlığına etkisi hesaba katılmamıştır.",
+      "Yalnızca ilk satın alma bedeli karşılaştırılmalıdır.",
+      "%1 olasılık mühendislik analizinde ihmal edilir.",
+      "Olasılıklar yalnızca çeyreklik dönemlerde kıyaslanabilir."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 17,
+    "chapter": "Etik",
+    "question": "Bir raporda tesisin “üç katmanlı korumaya” sahip olduğu belirtiliyor, ancak üç sistemin de aynı ana elektrik hattından beslendiği görülüyor. En isabetli değerlendirme hangisidir?",
+    "choices": [
+      "Üç sistem de aynı hatta bağlı olduğundan tek bir arıza hepsini devre dışı bırakabilir (ortak neden hatası); koruma iddiası zayıftır.",
+      "Rapor doğrudur; sistem sayısı, sistemlerin birbirinden bağımsız olmasından daha önemlidir.",
+      "Katman sayısı beşe çıkarılırsa sorun kendiliğinden çözülür.",
+      "Elektrik beslemesi güvenlik analizinin kapsamı dışındadır.",
+      "Yalnızca panonun yerini değiştirmek tüm riski ortadan kaldırır."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 18,
+    "chapter": "Etik",
+    "question": "Bir üretici, birim maliyeti düşük bir koruyucu parçayı maliyet gerekçesiyle eklememeye karar veriyor ve bu risk analizini kullanıcılarla paylaşmıyor. Etik açıdan en ağır sorun nedir?",
+    "choices": [
+      "Karar sürecinde finansal ölçütlerin kullanılması.",
+      "Değerlendirmenin seri üretimden önce yapılması.",
+      "Riski taşıyan kişilerin bilgilendirilmemesi, dolayısıyla bu riski kabul edip etmeme konusunda söz hakkı bulunmaması.",
+      "Alternatif senaryoların tablo hâlinde incelenmesi.",
+      "Parçanın birim maliyetinin rekabetçi tutulmaya çalışılması."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 19,
+    "chapter": "Etik",
+    "question": "Carroll’ın kurumsal sosyal sorumluluk piramidinde, yasa zorunlu kılmasa bile paydaşlara zarar vermemeyi “beklenen” davranış sayan katman hangisidir?",
+    "choices": [
+      "Ekonomik",
+      "Yasal",
+      "Hayırseverlik (gönüllü)",
+      "Etik",
+      "Teknik"
+    ],
+    "correct": 3
+  },
+  {
+    "n": 20,
+    "chapter": "Etik",
+    "question": "“Vergisini ödeyen, yasalara uyan ve kâr eden bir işletme toplumsal sorumluluğunu tam olarak yerine getirmiştir” görüşüne, paydaş kuramı açısından en güçlü itiraz hangisidir?",
+    "choices": [
+      "Vergilerin yasal süreden önce ödenmesi gerekir.",
+      "Yasanın kapsamadığı alanlarda da etkilenen grupların meşru hak ve çıkarları bulunabilir.",
+      "Toplumsal ihtiyaçları yalnızca hissedarlar belirleyebilir.",
+      "Mevzuat sık değiştiği için uyumsuzluk normaldir.",
+      "İtibar için kârlılık hedefinden tamamen vazgeçilmelidir."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 21,
+    "chapter": "Etik",
+    "question": "Bir firma ambalajında “çevre dostu” demek istiyor. Bu iddianın dürüst sayılabilmesi için en önemli koşul hangisidir?",
+    "choices": [
+      "İfadenin büyük ve dikkat çekici harflerle yazılması.",
+      "Rakiplerin de benzer bir ifade kullanması.",
+      "Firmanın geçmişte çevre ödülü almış olması.",
+      "“Çevreye hiç zarar vermez” gibi kesin ve geniş bir ifade kullanılması.",
+      "İddianın belirli bir ölçüte ve karşılaştırmaya dayanması, yaşam döngüsü verisiyle desteklenmesi ve doğrulanabilir olması."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 22,
+    "chapter": "Etik",
+    "question": "Aşağıdakilerden hangisi bir kurumun sorumluluğunu yasal zorunlulukların ötesine taşıdığını en iyi gösterir?",
+    "choices": [
+      "Yasal zorunluluk bulunmayan bir ergonomi veya güvenlik riskini gönüllü olarak gidermek.",
+      "İdari para cezasını son ödeme gününde yatırmak.",
+      "Zorunlu faaliyet raporunu erken teslim etmek.",
+      "Yasal defter ve kayıtları düzenli tutmak.",
+      "Mevcut etiketleme yönetmeliğine uymak."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 23,
+    "chapter": "Etik",
+    "question": "Gerçekte kararınız etkilenmemiş olsa bile, dışarıdan bakanlar tarafsızlığınızın zedelendiğini düşünüyorsa bu hangi çıkar çatışması türüdür?",
+    "choices": [
+      "Fiili (gerçek)",
+      "Potansiyel (olası)",
+      "Görünürdeki (algılanan)",
+      "Kasıtlı",
+      "Geçici"
+    ],
+    "correct": 2
+  },
+  {
+    "n": 24,
+    "chapter": "Etik",
+    "question": "Bir mühendis, doğrulama raporuna olumsuz sonuçlanan bir testi hiç koymuyor. Derste gördüğümüz dürüstlük ihlalleri arasında bu neye karşılık gelir?",
+    "choices": [
+      "Fabrikasyon (veri uydurma)",
+      "İntihal",
+      "Rüşvet",
+      "Çarpıtma (falsification)",
+      "Kayırmacılık"
+    ],
+    "correct": 3
+  },
+  {
+    "n": 25,
+    "chapter": "Etik",
+    "question": "Yakın arkadaşınızın ortağı olduğu bir firma, sorumlu olduğunuz ihaleye teklif veriyor. Adil davranacağınızdan emin olsanız bile etik kurallar neden ilişkiyi beyan etmenizi ister?",
+    "choices": [
+      "Yakınların katıldığı ihaleler her durumda yasaktır.",
+      "Beyan etmek, taraflı olduğunuzun kabulü sayıldığı için.",
+      "Rakip firmaların arkadaşlık listesine erişebilmesi için.",
+      "Bu tür ihalelerde karar yetkisi her zaman genel kuruldadır.",
+      "Kişi kendi tarafsızlığını doğru değerlendiremeyebilir ve dışarıdan bakanlar da bunu bilemez; bu yüzden ilişki açıkça beyan edilir."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 26,
+    "chapter": "Etik",
+    "question": "Aşağıdaki durumlardan hangisi bir mühendis için etik açıdan en yüksek riski taşır?",
+    "choices": [
+      "Teknik toplantıda ikram edilen standart kahve.",
+      "Sonuçlanmamış bir ihalede teklif veren firmanın, değerlendirmeyi yapan size pahalı bir akşam yemeği ısmarlaması.",
+      "Fuar standında dağıtılan düşük değerli logolu kalem.",
+      "Tedarikçinin tüm müşterilerine gönderdiği kurumsal masa takvimi.",
+      "Ekip odasına ortak kullanım için bırakılan küçük ikram kutusu."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 27,
+    "chapter": "Etik",
+    "question": "Bilgi uçurma karar ağacında, dış mercilere başvurmadan önce genellikle hangi adımlar izlenir?",
+    "choices": [
+      "Doğrudan basına bilgi vermek.",
+      "Gizli kurum belgelerini izinsiz toplu olarak kopyalamak.",
+      "Kanıtları doğrulamak, yazılı bildirim yapmak ve kurum içinde üst kademelere taşımak.",
+      "Sosyal medyada kamuoyu desteği aramak.",
+      "Konu kendiliğinden çözülene kadar sessiz kalmak."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 28,
+    "chapter": "Etik",
+    "question": "Can veya mal güvenliğini tehlikeye sokan bir durumda mühendisin mesleki yargısı reddedilirse (NSPE II.1.a yaklaşımı) ne yapılmalıdır?",
+    "choices": [
+      "İşvereni/müşteriyi ve duruma göre uygun diğer yetkili mercileri bilgilendirmek.",
+      "Kayıt tutmadan karara uymak.",
+      "İstifa edip kimseye bilgi vermemek.",
+      "Yalnızca özel sohbetlerde meslektaşlara anlatmak.",
+      "Sorumluluğu tamamen yükleniciye devretmek."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 29,
+    "chapter": "Etik",
+    "question": "Bir köprü bileşeninin hesabında hata tespit ettiniz; yöneticiniz “Sorun yok, devam edelim” diyor. En uygun tutum hangisidir?",
+    "choices": [
+      "Yöneticinin yetkisine dayanarak konuyu kapatmak.",
+      "Aynı gün basını aramak.",
+      "Kimseye haber vermeden çizim dosyasında tek taraflı değişiklik yapmak.",
+      "Yapı tamamlanana kadar beklemek.",
+      "Hatayı bağımsızca doğrulamak, yazılı bildirmek ve gerekirse üst yönetime taşımak."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 30,
+    "chapter": "Etik",
+    "question": "“Güvenlik riskini bildirmek işverene sadakatsizliktir” diyen bir meslektaşa en tutarlı mühendislik yanıtı hangisidir?",
+    "choices": [
+      "Sadakat, her tür kusurun kurum içinde tutulmasını gerektirir.",
+      "Güvenlik değerlendirmesi yalnızca yöneticilerin yetkisindedir.",
+      "Sadakat yalnızca üst düzey yöneticiler için geçerlidir.",
+      "Sadakat önemlidir ama sınırsız değildir; kamunun güvenliği ve refahı önce gelir.",
+      "Bildirim sadakatsizliktir, ancak bazen yararlı olabilir."
+    ],
+    "correct": 3
+  },
+  {
+    "n": 31,
+    "chapter": "Etik",
+    "question": "Hangi koşulda iç basamakların tamamlanmasını beklemeden doğrudan yetkili dış mercilere başvurmak daha savunulabilir hâle gelir?",
+    "choices": [
+      "Yöneticinin iletişim üslubu sert olduğunda.",
+      "Ciddi ve yakın bir tehlike varsa ve iç sürecin beklenmesi geri dönüşü olmayan zarara yol açacaksa.",
+      "Kısa süre içinde işten ayrılma planı olduğunda.",
+      "Küçük bir idari aksaklık yaşandığında.",
+      "Kurumun geçmiş kârlılığı yüksek olduğunda."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 32,
+    "chapter": "Etik",
+    "question": "Geçmiş yıllarda belirli bir bölgeden gelen kredi başvurularının büyük oranda reddedildiği verilerle eğitilen bir model, yeni dönemde de aynı bölgedeki başvuruları ağırlıklı olarak reddediyor. Bu durum en çok neye işaret eder?",
+    "choices": [
+      "Bölgenin gerçekten kredi riski taşıdığının kesin kanıtına.",
+      "Modelin öğrenme yeteneğinin olmadığına.",
+      "Modelin geçmişteki yapısal eşitsizlikleri yeniden üretiyor olabileceğine ve bu yüzden denetlenmesi gerektiğine.",
+      "Donanım belleğinin yetersiz kaldığına.",
+      "Çıktıların hukuka uygun olduğunun garantisine."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 33,
+    "chapter": "Etik",
+    "question": "Sürücüsüz araçların kaçınılmaz kaza senaryolarında ne yapması gerektiğine dair geniş katılımlı bir anketin sonucu neden doğrudan kural olarak kodlanmamalıdır?",
+    "choices": [
+      "Anket toplumsal eğilimi yansıtır; hukuki hak, anayasal ilke ve güvenlik standardının yerini tutmaz.",
+      "Çoğunluk görüşleri her zaman yanlıştır.",
+      "Mühendislerin anket verilerine erişmesi yasaktır.",
+      "Yazılımlar koşul ifadeleriyle karar veremez.",
+      "Anket sonuçları ülkeden ülkeye değiştiği için hiçbir şekilde dikkate alınamaz."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 34,
+    "chapter": "Etik",
+    "question": "Bir hava durumu uygulaması, çalışması için gerekli olmayan rehber, mikrofon ve konum geçmişi izinlerini istiyor. Bu talebe karşı en uygun mühendislik ilkesi hangisidir?",
+    "choices": [
+      "Mümkün olan en yeni API’lerin tamamını etkinleştirmek.",
+      "Arayüzü yalnızca ikonlarla sadeleştirmek.",
+      "İleride işe yarayabilir düşüncesiyle tüm veriyi toplamak.",
+      "Reklam gelirini en üst düzeye çıkarmak.",
+      "Yalnızca amaç için gerekli olan en az veriyi istemek."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 35,
+    "chapter": "Etik",
+    "question": "Yılda 2 milyon çocuk koltuğu satan bir üretici, 3 dolarlık bir toka iyileştirmesinin her 200.000 koltukta 1 ağır yaralanmayı önleyeceğini hesaplıyor (yılda yaklaşık 10 yaralanma, 6 milyon dolar ek maliyet; yani önlenen yaralanma başına yaklaşık 600.000 dolar). Yönetim, önlenen yaralanmaların parasal değerinin bu maliyetten düşük olduğunu söyleyerek iyileştirmeyi reddediyor. Bu akıl yürütmenin etik açıdan en zayıf yönü nedir?",
+    "choices": [
+      "Hesapta çarpma işleminin yanlış yapılmış olması.",
+      "Kararın seri üretimden önce verilmiş olması.",
+      "Maliyetin dolar cinsinden ifade edilmiş olması.",
+      "Çocukların sağlığını yalnızca para kalemlerine indirgemesi; riski taşıyan çocukların ve ailelerin güvenlik hakkını hesabın dışında bırakması.",
+      "Yasal asgari şartlar sağlandığı için etik incelemeye gerek bulunmaması."
+    ],
+    "correct": 3
+  },
+  {
+    "n": 36,
+    "chapter": "Etik",
+    "question": "“Sosyal amaçlara kaynak ayırmak başkasının parasını harcamaktır; kamusal sorunlar devletin işidir” yaklaşımı hangi kurama ve gerekçeye dayanır?",
+    "choices": [
+      "Paydaş kuramı; etkilenen tüm gruplar karar sürecinde eşit yetkilidir.",
+      "Hissedar kuramı (Friedman); yöneticiler mülk sahiplerinin vekilidir ve onların parasını harcamaktadır.",
+      "Carroll piramidi; gönüllü bağış zorunludur.",
+      "Toplumsal sözleşme; şirketler yasama organı gibi davranmalıdır.",
+      "Yeşil aklama; amaç marka algısını güzelleştirmektir."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 37,
+    "chapter": "Etik",
+    "question": "Asgari yasal şartlara uyan bir işletme, yalnızca kâr marjını artırmak için çalışanlarına insanca yaşamaya yetmeyen bir ücret ödüyor. Carroll piramidinde hangi katman zedelenir?",
+    "choices": [
+      "Etik katman",
+      "Yasal katman",
+      "Ekonomik katman",
+      "Hayırseverlik katmanı",
+      "Hiçbir katman"
+    ],
+    "correct": 0
+  },
+  {
+    "n": 38,
+    "chapter": "Etik",
+    "question": "500.000 pil paketinde birim başına 2 dolar tasarruf için hiç denetlenmemiş bir tedarikçi seçilmesi ve kutuya “sorumlu kaynaklı” yazılması isteniyor. Mühendisin en tutarlı adımı nedir?",
+    "choices": [
+      "Tasarrufu kabul edip ambalaj metnini pazarlamaya bırakmak.",
+      "Kendi teknik görevinin dışında kalıp sessiz kalmak.",
+      "Paydaşlar üzerindeki etkileri listelemek, tedarikçi denetimi istemek ve doğrulanmamış beyanı onaylamamak.",
+      "İç yollara başvurmadan doğrudan basına açıklama yapmak.",
+      "Tedarikçiyi onaylayıp itirazını yalnızca kişisel notunda tutmak."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 39,
+    "chapter": "Etik",
+    "question": "İhalede en düşük teklif kuzeninizin şirketinden geliyor ve teknik olarak da rekabetçi görünüyor. En doğru kurumsal prosedür nedir?",
+    "choices": [
+      "Teklifi seçip akrabalığı gizlemek.",
+      "Görünümü kurtarmak için teklifi gerekçesiz elemek.",
+      "Akrabalığı sözlü belirtip değerlendirmeyi tek başına sürdürmek.",
+      "Soruşturma açılmasını beklemeden işten istifa etmek.",
+      "Akrabalığı yazılı beyan etmek, süreçten çekilmek ve değerlendirmeyi bağımsız bir kişi veya kurula bırakmak."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 40,
+    "chapter": "Etik",
+    "question": "Tedarikçi çeliğin kalitesini haber vermeden değiştirmiş, sertifikalar gecikmiş ve sevkiyat Cuma günü yapılacak. Bilgi uçurma karar ağacına göre ilk iki adım hangisidir?",
+    "choices": [
+      "Durumu doğrulamak ve amire yazılı olarak bildirmek.",
+      "Doğrudan düzenleyici kuruma şikâyet dilekçesi vermek.",
+      "Kimseye haber vermeden sevkiyatı fiilen engellemek.",
+      "Önce basını bilgilendirmek.",
+      "Sevkiyatı onaylayıp notu kişisel dosyada saklamak."
+    ],
+    "correct": 0
+  },
+  {
+    "n": 41,
+    "chapter": "Etik",
+    "question": "Geçmiş özgeçmişlerle eğitilen bir işe alım aracının, “kadın” kelimesi geçen özgeçmişleri düşük puanladığı fark ediliyor. Mühendis olarak en uygun ilk adım hangisidir?",
+    "choices": [
+      "Sonuçları sorgulamadan aracı kullanmaya devam etmek, çünkü algoritma tarafsızdır.",
+      "Yalnızca bu kelimeyi listeden silip konuyu kapatmak.",
+      "Sorunu kimseye söylemeden aracı kendi başına devre dışı bırakmak.",
+      "Sonuçları gruplara göre incelemek, eğitim verisini gözden geçirmek ve sorunu yetkililere bildirerek denetim yapılmasını sağlamak.",
+      "Yalnızca daha fazla geçmiş veri ekleyip aynı modeli yeniden eğitmek."
+    ],
+    "correct": 3
+  },
+  {
+    "n": 42,
+    "chapter": "Etik",
+    "question": "Bir mühendis tasarımda güvenlik payını (safety factor) seçerken en doğru yaklaşım hangisidir?",
+    "choices": [
+      "Maliyeti hiç düşünmeden mümkün olan en büyük değeri seçmek.",
+      "Maliyeti düşürmek için standartta öngörülen değerin altına inmek.",
+      "Arızanın olası sonucunu ve belirsizlikleri maliyetle birlikte tartmak, standartların altına inmemek.",
+      "Rakiplerin kullandığı değeri sorgulamadan kopyalamak.",
+      "Güvenlik payını yalnızca pazarlama biriminin isteğine göre belirlemek."
+    ],
+    "correct": 2
+  },
+  {
+    "n": 43,
+    "chapter": "Etik",
+    "question": "Kurumsal sosyal sorumlulukta “tedarik zinciri şeffaflığı” neden özellikle önemli bir etik göstergedir?",
+    "choices": [
+      "Fatura formatlarını standartlaştırdığı için.",
+      "Alt yüklenicilerdeki iş güvenliği ve insan hakları ihlallerinin görünür olmasını sağladığı için.",
+      "Ürün fiyatını her zaman düşürdüğü için.",
+      "Yasal denetimleri gereksiz kıldığı için.",
+      "Yalnızca depo maliyetlerini azalttığı için."
+    ],
+    "correct": 1
+  },
+  {
+    "n": 44,
+    "chapter": "Etik",
+    "question": "Bir dergide hakemlik yapan akademisyen, kendi laboratuvarının doğrudan rakibi olan bir grubun makalesini değerlendirmek üzere görevlendiriliyor. En doğru etik adım hangisidir?",
+    "choices": [
+      "İncelemeyi geciktirerek rakibin yayın hızını düşürmek.",
+      "Makaledeki yöntemi kendi çalışmasında kullanmak.",
+      "Yalnızca olumsuz bir dil kullanarak ret önermek.",
+      "Metni meslektaşlarıyla paylaşıp görüş almak.",
+      "Çıkar çatışmasını editöre bildirip incelemeden çekilmek."
+    ],
+    "correct": 4
+  },
+  {
+    "n": 45,
+    "chapter": "Etik",
+    "question": "Kurum içi etik hattına yapılan bildirimlerde “misilleme yasağı” (non-retaliation) ilkesinin temel amacı nedir?",
+    "choices": [
+      "Hatalı bildirimleri ödüllendirmek.",
+      "Yönetici performans değerlendirmelerini kaldırmak.",
+      "İç denetim raporlarını kamuya açmak.",
+      "Çalışanların güvenlik veya usulsüzlük kaygılarını korkmadan dile getirebilmesini sağlamak.",
+      "Disiplin yönetmeliklerini işlevsiz kılmak."
+    ],
+    "correct": 3
+  },
+  {
+    "n": 46,
+    "chapter": "Etik",
+    "question": "Yüksek riskli bir yapay zekâ karar sisteminde (tıp, mühendislik vb.) insan gözetimi (human-in-the-loop) hangi durumda zayıf kalır?",
+    "choices": [
+      "Uzmanın, sistem uyarılarını incelemeden otomasyona aşırı güvenerek (otomasyon yanlılığı) hepsini onaylaması.",
+      "Sistem çıktısının uzman tarafından doğrulandığı iş akışı.",
+      "Belirsizliği yüksek (güven düzeyi düşük) vakaların uzmana yönlendirilmesi.",
+      "Model karar gerekçesinin denetim günlüğüne kaydedilmesi.",
+      "Periyodik sapma (drift) testlerinin yapılması."
+    ],
+    "correct": 0
+  }
+];
+function lI({userId:a,start:e,close:l,career:t,chooseCourse:i}){return t===void 0?(0,b.jsxs)("section",{className:"sf os-menu mx-auto w-full","aria-labelledby":"soru-baslik",children:[l&&(0,b.jsxs)("button",{className:"os-link",onClick:l,children:[(0,b.jsx)(Dl,{size:17})," Dersler"]}),(0,b.jsx)("h1",{id:"soru-baslik",children:"Sorular"}),[!1,!0,"ethics"].map(u=>(0,b.jsx)("div",{className:"os-video",children:(0,b.jsxs)("button",{className:"os-start",onClick:()=>i(u),children:[(0,b.jsxs)("span",{children:[(0,b.jsx)("b",{children:u==="ethics"?ethicsTitle:u?"Kariyer Y\xF6netimi":"\u0130\u015Fletim Sistemleri"}),(0,b.jsxs)("small",{children:[u==="ethics"?ethicsQuestions.length:u?kr.length:yr.length," soru"]})]}),(0,b.jsx)(xt,{size:22})]})},String(u)))]}):(0,b.jsx)(pp,{userId:a,start:e,career:t,back:()=>i()},String(t))}function pp({userId:a,start:e,career:l,back:t}){let i=l==="ethics"?ethicsQuestions:l?kr:yr,u=l==="ethics"?ethicsTitle:l?"Kariyer Y\xF6netimi":"\u0130\u015Fletim Sistemleri",[r,n]=(0,aa.useState)(""),[d,f]=(0,aa.useState)(()=>Math.max(0,i.findIndex(h=>h.n===e))),[k,p]=(0,aa.useState)({}),[m,I]=(0,aa.useState)(!1),L=(l==="ethics"?"derslik:etik:v1:":l?"derslik:kariyer:v1:":"derslik:video-sorular:v1:")+a,x=(0,aa.useRef)(null),D=(0,aa.useRef)({at:0,sum:0,locked:!1}),s=i[d];(0,aa.useEffect)(()=>{queueMicrotask(()=>{try{let h=localStorage.getItem(L);h&&p(JSON.parse(h))}catch{I(!0)}})},[L]);function o(h){let v={...k,[s.n]:h};p(v);try{localStorage.setItem(L,JSON.stringify(v)),I(!1)}catch{I(!0)}}let c=i.length,y=(0,aa.useCallback)((h,v=!1)=>{d+h>=c?t():d+h>=0&&(n((v?"x":"y")+h),f(d+h))},[c,d,t,f]);return(0,aa.useEffect)(()=>{let h=x.current;if(!h||d<0)return;let v=h.querySelector("[data-feed-scroll]");function S(O,Na){return[O?.closest("textarea"),v].some(K=>K&&(Na>0?K.scrollTop+K.clientHeight<K.scrollHeight-1:K.scrollTop>1))}function z(O){if(O.ctrlKey||document.querySelector("dialog[open]"))return;let Na=Math.abs(O.deltaX)>Math.abs(O.deltaY),_a=Na?O.deltaX:O.deltaY;if(!_a)return;let K=D.current,Kd=performance.now();if((Kd-K.at>145||!K.locked&&_a*K.sum<0)&&(K.sum=0,K.locked=!1),K.at=Kd,K.locked&&K.sum){O.preventDefault();return}if(!Na&&S(O.target,_a)){K.locked=!0,K.sum=0;return}O.preventDefault(),!K.locked&&(K.sum+=_a*(O.deltaMode===1?16:O.deltaMode===2?v.clientHeight:1),Math.abs(K.sum)>=48&&(K.locked=!0,(K.sum<0||d<i.length-1)&&y(K.sum>0?1:-1,Na)))}let M;function H(O){M=void 0,!(O.touches.length!==1||O.target.closest(".os-pad,textarea,dialog"))&&(M={x:O.touches[0].clientX,y:O.touches[0].clientY,top:!S(O.target,-1),bottom:!S(O.target,1)})}function Ka(O){if(!M||O.touches.length)return;let Na=M.y-O.changedTouches[0].clientY,_a=M.x-O.changedTouches[0].clientX;Math.abs(_a)>48&&Math.abs(_a)>Math.abs(Na)*1.25&&(_a<0||d<i.length-1)?y(_a>0?1:-1,!0):Math.abs(Na)>54&&Math.abs(Na)>Math.abs(_a)&&(Na>0&&M.bottom&&d<i.length-1||Na<0&&M.top)&&y(Na>0?1:-1),M=void 0}return h.addEventListener("wheel",z,{passive:!1}),h.addEventListener("touchstart",H,{passive:!0}),h.addEventListener("touchend",Ka),()=>{h.removeEventListener("wheel",z),h.removeEventListener("touchstart",H),h.removeEventListener("touchend",Ka)}},[d,i.length,y]),(0,b.jsx)("div",{className:"akis-kok",children:(0,b.jsxs)("div",{className:"sf test-ekrani os-test","data-direction":r,ref:x,children:[(0,b.jsxs)("header",{children:[(0,b.jsxs)("button",{"aria-label":"Ders se\xE7imine d\xF6n",onClick:t,children:[(0,b.jsx)(Dl,{})," ",u]}),(0,b.jsxs)("span",{className:"test-sayac",children:[(0,b.jsx)("b",{children:d+1})," / ",i.length]})]}),(0,b.jsx)("div",{className:"sf-cubuk",children:(0,b.jsx)("i",{style:{width:100*(d+1)/i.length+"%"}})}),m&&(0,b.jsx)("small",{role:"alert",children:"Cevab\u0131n bu taray\u0131c\u0131ya kaydedilemedi."}),(0,b.jsx)(yp,{item:s,draft:k[s.n]||{},save:o,move:y,back:t,last:d===i.length-1},s.n)]})})}var gp={92:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjk0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIj4KIDxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMjk0IiByeD0iMTYiIGZpbGw9IiMxODIxMmUiLz4KIDxkZWZzPjxtYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI2IiByZWZZPSIzLjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw3IDMuNSAwIDdaIiBmaWxsPSIjYWFjNmZmIi8+PC9tYXJrZXI+PC9kZWZzPjx0ZXh0IHg9IjIwMCIgeT0iMjkiIGZpbGw9IiNhYWM2ZmYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI2MDAiPlRlayDDtnJuZWtsaSBrYXluYWtsYXJkYSBiZWtsZW1lIMOnZXZyaW1pPC90ZXh0PjxjaXJjbGUgY3g9IjYzIiBjeT0iOTAiIHI9IjI5IiBmaWxsPSIjMjUzNDQ4IiBzdHJva2U9IiNhYWM2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYzIiB5PSI5NiIgZmlsbD0iI2Y4ZjhmNSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCI+UDE8L3RleHQ+PGNpcmNsZSBjeD0iMzM3IiBjeT0iMjA4IiByPSIyOSIgZmlsbD0iIzI1MzQ0OCIgc3Ryb2tlPSIjYWFjNmZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMzciIHk9IjIxNCIgZmlsbD0iI2Y4ZjhmNSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCI+UDI8L3RleHQ+PHJlY3QgeD0iMzA1IiB5PSI2NSIgd2lkdGg9IjY0IiBoZWlnaHQ9IjUwIiByeD0iOCIgZmlsbD0iIzYyNGMzMiIvPjx0ZXh0IHg9IjMzNyIgeT0iOTEiIGZpbGw9IiNmZmNmODYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI1MDAiPlIxPC90ZXh0PjxjaXJjbGUgY3g9IjMzNyIgY3k9IjEwMyIgcj0iNCIgZmlsbD0iI2ZmY2Y4NiIvPjxyZWN0IHg9IjMxIiB5PSIxODMiIHdpZHRoPSI2NCIgaGVpZ2h0PSI1MCIgcng9IjgiIGZpbGw9IiM2MjRjMzIiLz48dGV4dCB4PSI2MyIgeT0iMjA5IiBmaWxsPSIjZmZjZjg2IiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNTAwIj5SMjwvdGV4dD48Y2lyY2xlIGN4PSI2MyIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iI2ZmY2Y4NiIvPjxwYXRoIGQ9Ik05NiA5MEgyOTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2FhYzZmZiIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIyMDAiIHk9Ijc5IiBmaWxsPSIjZjhmOGY1IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNTAwIj7EsHN0ZWs8L3RleHQ+PHBhdGggZD0iTTMzNyAxMTdWMTc0IiBmaWxsPSJub25lIiBzdHJva2U9IiNhYWM2ZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtZGFzaGFycmF5PSJub25lIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjI5NyIgeT0iMTUxIiBmaWxsPSIjZjhmOGY1IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNTAwIj5UYWhzaXM8L3RleHQ+PHBhdGggZD0iTTMwNCAyMDhIMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNhYWM2ZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMjAwIiB5PSIxOTciIGZpbGw9IiNmOGY4ZjUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI1MDAiPsSwc3RlazwvdGV4dD48cGF0aCBkPSJNNjMgMTgwVjEyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYWFjNmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWRhc2hhcnJheT0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIxMDYiIHk9IjE1MSIgZmlsbD0iI2Y4ZjhmNSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjUwMCI+VGFoc2lzPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjczIiBmaWxsPSIjZmZjZjg2IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNTAwIj5QMSB2ZSBQMiBiaXJiaXJpbmluIGtheW5hxJ/EsW7EsSBiZWtsaXlvci48L3RleHQ+Cjwvc3ZnPgo="};function bp(){let[a,e]=(0,aa.useState)();return(0,b.jsx)(lI,{career:a,chooseCourse:e,userId:"public"})}(0,tI.createRoot)(document.querySelector("#root")).render((0,b.jsx)(bp,{}));})();
 /*! Bundled license information:
 
 react/cjs/react.production.js:
